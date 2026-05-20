@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Advertising & PPC Agency for Profitable Growth | Growisto</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Poppins",sans-serif;color:#1a1a2e;background:#fff;font-size:15px;line-height:1.6}
+.topbar{background:#f8f8f8;border-bottom:1px solid #ebebeb;padding:8px 0}
+.topbar-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;gap:24px}
+.topbar a{color:#555;text-decoration:none;font-size:13px}
+.sitenav{background:#fff;border-bottom:1px solid #f0f0f0;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:70px}
+.navlinks{display:flex;align-items:center;gap:28px;list-style:none}
+.navlinks a{font-size:14px;font-weight:500;color:#1a1a2e;text-decoration:none}
+.nav-btn{background:#fb673b;color:#fff!important;padding:11px 24px;border-radius:6px;font-size:13.5px;font-weight:600;text-decoration:none}
+
+/* HERO */
+.hero{background:#dff2ef;padding:64px 0 60px}
+.hero-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1fr 460px;gap:60px;align-items:center}
+.hero h1{font-size:42px;font-weight:700;line-height:1.18;margin-bottom:18px}
+.hero h1 .orange{color:#fb673b}
+.hero h1 .dark{color:#051441}
+.hero-desc{font-size:15px;color:#444;line-height:1.7;margin-bottom:22px}
+.hero-bullets{list-style:none;margin-bottom:28px}
+.hero-bullets li{display:flex;align-items:center;gap:12px;font-size:14px;color:#333;margin-bottom:12px}
+.hcheck{width:24px;height:24px;border-radius:50%;background:#1e6b5a;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:12px;font-weight:700}
+.hero-badges{display:flex;gap:12px;flex-wrap:wrap}
+.hero-badge-box{background:#fff;border:1.5px solid #e2e2e2;border-radius:8px;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.hero-badge-box img{height:34px;width:auto;object-fit:contain;max-width:90px}
+.badge-num{font-size:22px;font-weight:800;color:#051441}
+.badge-lbl{font-size:12px;color:#666}
+.hero-card{background:#fff;border-radius:12px;padding:32px 28px;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+.hero-card h3{font-size:20px;font-weight:700;color:#051441;margin-bottom:24px;line-height:1.3;text-align:center}
+.hinput{display:block;width:100%;border:1.5px solid #e0e0e0;border-radius:8px;padding:13px 16px;font-size:14px;font-family:"Poppins",sans-serif;color:#333;margin-bottom:12px;outline:none}
+.hinput::placeholder{color:#aaa}
+.hbtn{width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:14px;font-size:14px;font-weight:600;cursor:pointer;font-family:"Poppins",sans-serif}
+.hbtn-note{text-align:center;font-size:12px;color:#aaa;margin-top:10px}
+
+/* SHARED */
+.sec-inner{max-width:1200px;margin:0 auto;padding:0 40px}
+.sec-title{font-size:30px;font-weight:700;color:#051441;text-align:center;margin-bottom:36px}
+
+/* CLIENTS */
+.clients{background:#fff;padding:60px 0;border-top:1px solid #eee}
+.logos-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.logo-box{border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 16px;display:flex;align-items:center;justify-content:center;min-height:76px}
+.logo-box img{max-height:38px;max-width:100%;object-fit:contain}
+
+/* STATS */
+.stats{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+.stat-card{border:1.5px solid #e0e0e0;border-radius:8px;padding:28px 20px}
+.stat-num{font-size:34px;font-weight:700;color:#367588;margin-bottom:6px}
+.stat-label{font-size:12.5px;color:#666;line-height:1.45}
+.award-card{border:2px solid #f5c842;border-radius:10px;padding:22px 28px;display:flex;align-items:center;gap:28px}
+.award-icon{width:48px;height:48px;border-radius:50%;background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.award-meta{margin-right:24px;min-width:130px}
+.award-meta-cat{font-size:11px;font-weight:700;color:#7c5cfc;text-transform:uppercase}
+.award-meta-year{font-size:13px;font-weight:600;color:#333;margin:2px 0}
+.award-meta-name{font-size:12px;color:#666}
+.award-text h4{font-size:20px;font-weight:700;color:#051441;margin-bottom:4px}
+.award-text p{font-size:13.5px;color:#555;line-height:1.5}
+
+/* WHY CHOOSE */
+.why-choose{background:#f5f5f5;padding:0 0 60px}
+.why-header{background:#2c7a8c;padding:28px 40px;text-align:center}
+.why-header h2{font-size:26px;font-weight:700;color:#fff;margin-bottom:6px}
+.why-header p{font-size:14px;color:rgba(255,255,255,.8)}
+.why-inner{max-width:1200px;margin:0 auto;padding:0 40px}
+.why-col-header-row{display:grid;grid-template-columns:1fr 1fr}
+.why-col-head{padding:14px 24px;text-align:center;font-size:15px;font-weight:700}
+.why-col-head.green{background:#edf7f0;color:#1e6b5a}
+.why-col-head.red{background:#fef2f2;color:#c0392b}
+.why-cols{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #e8e8e8;border-radius:0 0 12px 12px;overflow:hidden}
+.why-col{padding:24px}
+.why-col.grow{background:#fff;border-right:1px solid #e8e8e8}
+.why-col.typ{background:#fafafa}
+.why-item{margin-bottom:20px}
+.why-item-title{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#051441;margin-bottom:5px}
+.w-check{width:20px;height:20px;border-radius:50%;background:#1e6b5a;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700}
+.w-x{width:20px;height:20px;border-radius:50%;background:#c0392b;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:12px;font-weight:700}
+.why-item-desc{font-size:12.5px;color:#555;line-height:1.6;padding-left:28px}
+
+/* MID CTA */
+.mid-cta{background:#fff;padding:0 0 60px}
+.mid-cta-box{background:#2c4a5a;border-radius:12px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.mid-cta-left h2{font-size:26px;font-weight:700;color:#fff;margin-bottom:10px;line-height:1.3}
+.mid-cta-left p{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:20px;line-height:1.6}
+.mid-cta-checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mid-cta-check{display:flex;align-items:center;gap:8px;font-size:13px;color:#fff;font-weight:500}
+.mid-cta-check::before{content:"✓";color:#4dd9ac;font-weight:700;font-size:14px;flex-shrink:0}
+
+/* CASE STUDIES */
+.case-studies{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.case-eyebrow{text-align:center;margin-bottom:8px}
+.case-eyebrow span{font-size:13px;font-weight:600;color:#555;background:#f5f5f5;padding:4px 14px;border-radius:100px}
+.cases-row{display:flex;align-items:center;gap:16px;margin-top:24px}
+.case-cards-track{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1}
+.case-card{border:1.5px solid #e8e8e8;border-radius:12px;overflow:hidden}
+.case-card-top{padding:14px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
+.case-card-top.teal{background:#e8f7f5}
+.case-card-top.warm{background:#fff8f0}
+.case-cat{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#555}
+.case-brand-logo{height:26px;object-fit:contain;max-width:80px}
+.case-body{padding:20px}
+.case-body h3{font-size:17px;font-weight:700;color:#1a1a2e;line-height:1.35;margin-bottom:10px}
+.case-body h3 .hl{color:#fb673b}
+.case-body h3 .hl-teal{color:#1e6b5a}
+.case-body>p{font-size:13px;color:#666;line-height:1.6;margin-bottom:16px}
+.results-box{background:#f8fffe;border:1px solid #d4eee9;border-radius:8px;padding:14px 16px;margin-bottom:14px}
+.results-label{font-size:11px;font-weight:700;color:#009689;text-transform:uppercase;display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.results-label::before{content:"";width:6px;height:6px;border-radius:50%;background:#009689}
+.results-nums{display:flex;gap:20px}
+.rn-val{font-size:18px;font-weight:800;color:#fb673b}
+.rn-lbl{font-size:11px;color:#666;line-height:1.3}
+.strat-box{background:#f9f9f9;border-radius:8px;padding:14px 16px}
+.strat-title{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px}
+.strat-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.si{display:flex;align-items:flex-start;gap:6px;font-size:12px;color:#333;line-height:1.4}
+.si::before{content:"✓";color:#009689;font-weight:700;flex-shrink:0}
+.slider-arrow{width:32px;height:32px;border:1.5px solid #ddd;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;color:#555;cursor:pointer;flex-shrink:0}
+
+/* TESTIMONIALS */
+.testimonials{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;flex:1}
+.testi-card{background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;text-align:center}
+.testi-photo{width:68px;height:68px;border-radius:50%;object-fit:cover;margin:0 auto 12px;display:block;border:2px solid #eee}
+.testi-name{font-size:15px;font-weight:700;color:#051441;margin-bottom:4px}
+.testi-role{font-size:12px;color:#888;margin-bottom:14px}
+.testi-text{font-size:13px;color:#444;line-height:1.7;text-align:left}
+
+/* FREE ANALYSIS CTA */
+.free-analysis{background:#fff;padding:28px 0;text-align:center;border-top:1px solid #eee}
+.free-analysis p{font-size:14px;color:#555;margin-bottom:14px}
+.fa-btn{background:#fb673b;color:#fff;border:none;border-radius:6px;padding:13px 32px;font-family:"Poppins",sans-serif;font-size:14.5px;font-weight:600;cursor:pointer}
+
+/* SERVICES TABBED */
+.services{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.svc-title{font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:6px}
+.svc-title span{color:#fb673b}
+.svc-sub-text{text-align:center;font-size:14px;color:#666;margin-bottom:36px;max-width:780px;margin-left:auto;margin-right:auto}
+.svc-layout{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start}
+.svc-tabs{list-style:none}
+.svc-tab{padding:13px 18px;border:1.5px solid #e8e8e8;border-radius:8px;cursor:pointer;margin-bottom:8px;font-size:13.5px;font-weight:600;color:#333;background:#fff;transition:all .2s}
+.svc-tab.active{background:#2c7a8c;color:#fff;border-color:#2c7a8c}
+.svc-panel{border:1.5px solid #e8e8e8;border-radius:12px;padding:28px 32px}
+.svc-panel h3{font-size:19px;font-weight:700;color:#051441;margin-bottom:8px}
+.svc-panel-desc{font-size:14px;color:#555;line-height:1.7;margin-bottom:16px}
+.svc-panel h4{font-size:13px;font-weight:700;color:#333;margin-bottom:10px}
+.svc-panel ul{list-style:disc;padding-left:20px}
+.svc-panel ul li{font-size:13.5px;color:#444;margin-bottom:7px;line-height:1.55}
+.svc-cta-row{text-align:center;padding:20px 0 10px;font-size:13.5px;color:#555}
+.svc-cta-btn{background:#fb673b;color:#fff;border:none;border-radius:6px;padding:12px 28px;font-family:"Poppins",sans-serif;font-size:14px;font-weight:600;cursor:pointer;margin-top:12px}
+
+/* MARKETPLACES */
+.marketplaces{background:#fff;padding:48px 0;border-top:1px solid #eee}
+.mkt-pills{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.mkt-arrow{width:30px;height:30px;border:1.5px solid #ddd;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;color:#555;cursor:pointer}
+.mkt-pill{display:flex;align-items:center;gap:10px;border:1.5px solid #e0e0e0;border-radius:8px;padding:11px 24px;font-size:14px;font-weight:500;color:#333}
+
+/* FAQ */
+.faq{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.faq-inner{max-width:560px;margin:0 auto;padding:0 20px}
+.faq-title{font-size:26px;font-weight:700;color:#051441;text-align:center;margin-bottom:28px}
+.faq-item{border:1.5px solid #e8e8e8;border-radius:8px;margin-bottom:8px;overflow:hidden}
+.faq-q{padding:14px 18px;font-size:14px;font-weight:400;color:#1a1a2e;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#fff}
+.faq-q::after{content:"\2228";font-size:16px;color:#999;margin-left:10px;flex-shrink:0}
+.faq-item.open .faq-q::after{content:"\2227"}
+.faq-item.open .faq-q{color:#367588}
+.faq-a{padding:0 18px 14px;font-size:13.5px;color:#555;line-height:1.7;display:none}
+.faq-item.open .faq-a{display:block}
+.faq-contact{text-align:center;margin-top:24px;font-size:13px;color:#777}
+.faq-contact a{color:#fb673b;text-decoration:none}
+
+/* CONTACT */
+.contact{background:#367588;padding:60px 0}
+.contact-inner{max-width:1000px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1fr 440px;gap:60px;align-items:center}
+.contact-left h2{font-size:38px;font-weight:700;color:#fff;margin-bottom:14px}
+.contact-left>p{font-size:14.5px;color:rgba(255,255,255,.8);margin-bottom:28px;line-height:1.65}
+.contact-detail{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.contact-icon-box{width:40px;height:40px;background:rgba(255,255,255,.15);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.contact-lbl{font-size:12.5px;font-weight:700;color:#fff}
+.contact-val{font-size:13.5px;color:rgba(255,255,255,.8)}
+.contact-form-box{background:#fff;border-radius:12px;padding:30px 26px}
+.contact-form-box h3{font-size:18px;font-weight:700;color:#051441;margin-bottom:18px}
+.cinput{display:block;width:100%;border:1.5px solid #e2e8f0;border-radius:8px;padding:12px 16px;font-size:14px;font-family:"Poppins",sans-serif;color:#333;margin-bottom:10px;outline:none}
+.cinput::placeholder{color:#aaa}
+.cbtn{width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:13px;font-family:"Poppins",sans-serif;font-size:14.5px;font-weight:600;cursor:pointer}
+.cbtn-note{text-align:center;font-size:12px;color:#999;margin-top:8px}
+
+/* FOOTER */
+footer{background:#f5f5f5;padding:48px 0 28px;border-top:1px solid #e0e0e0}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 40px}
+.footer-grid{display:grid;grid-template-columns:180px 1fr;gap:40px}
+.footer-partners{display:flex;flex-direction:column;gap:10px}
+.footer-partner-box{background:#fff;border:1.5px solid #e8e8e8;border-radius:8px;padding:10px 14px;display:flex;align-items:center;justify-content:center;min-height:48px}
+.footer-links-wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.footer-col h5{font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:12px}
+.footer-col .sub-head{font-size:12px;font-weight:700;color:#333;margin:14px 0 8px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:6px}
+.footer-col ul li a{font-size:12.5px;color:#666;text-decoration:none}
+.footer-bottom{border-top:1px solid #ddd;margin-top:32px;padding-top:20px;text-align:center;font-size:12.5px;color:#999}
+.social-row{display:flex;gap:8px;margin-top:12px}
+.social-icon{width:32px;height:32px;border-radius:6px;background:#051441;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;text-decoration:none}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"What does an Amazon advertising agency do?","acceptedAnswer":{"@type":"Answer","text":"An Amazon advertising agency manages and optimises your complete Amazon ads stack including Sponsored Products, Sponsored Brands, Sponsored Display, and DSP campaigns, connecting advertising strategy to organic SEO and profitability metrics like TACoS."}},
+  {"@type":"Question","name":"How much does Amazon PPC management cost?","acceptedAnswer":{"@type":"Answer","text":"Two industry models: most agencies charge 8-15% of monthly ad spend, or a flat monthly retainer. Growisto scopes per engagement based on actual work required, not a percentage that grows with spend."}},
+  {"@type":"Question","name":"Is PPC better than SEO on Amazon?","acceptedAnswer":{"@type":"Answer","text":"Neither is better — they compound each other. Ad-driven sales velocity is a direct A9/A10 ranking signal. Higher organic rank reduces dependence on paid traffic and lowers TACoS over time."}},
+  {"@type":"Question","name":"What is the Amazon Advertising Flywheel?","acceptedAnswer":{"@type":"Answer","text":"The advertising flywheel is the compounding relationship between PPC and SEO: ad-driven sales velocity signals product relevance to Amazon's algorithm, improving organic rank, which generates more organic sales, lowering TACoS and freeing budget to reinvest in campaigns."}}
+]}
+</script>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar"><div class="topbar-inner">
+  <a href="mailto:growth@growisto.com">growth@growisto.com</a>
+  <a href="tel:+918828272657">+91 88282 72657</a>
+  <a href="tel:+16282809076">+1-628-280-9076</a>
+</div></div>
+
+<!-- NAV -->
+<nav class="sitenav"><div class="nav-inner">
+  <img src="https://www.growisto.com/wp-content/uploads/2023/04/Growisto-Logo-01-2-1.png" alt="Growisto" style="height:34px">
+  <ul class="navlinks">
+    <li><a href="#">Our Services &#9660;</a></li>
+    <li><a href="#">Industries &#9660;</a></li>
+    <li><a href="#">Our Clients</a></li>
+    <li><a href="#">Resources &#9660;</a></li>
+    <li><a href="#">About Us &#9660;</a></li>
+    <li><a href="#">Careers &#9660;</a></li>
+    <li><a class="nav-btn" href="#">Book a Strategy Call</a></li>
+  </ul>
+</div></nav>
+
+<!-- HERO -->
+<section class="hero"><div class="hero-inner">
+  <div>
+    <h1><span class="orange">Amazon PPC Management<br>&amp; Advertising Agency</span> <span class="dark">for Profitable<br>Growth</span></h1>
+    <p class="hero-desc">We own your complete Amazon advertising stack &#8212; Sponsored Products, Sponsored Brands, Sponsored Display, DSP, campaign architecture, bid strategy, keyword, product &amp; categorytargeting &#8212; so your ad growth is actually profitable — including Alexa for Shopping (formerly Rufus) readiness so AI-driven discovery works in your favour.</p>
+    <ul class="hero-bullets">
+      <li><span class="hcheck">&#10003;</span> Profitable growth optimized for TACoS, not just ACoS</li>
+      <li><span class="hcheck">&#10003;</span> PPC and SEO working together for compounding results</li>
+      <li><span class="hcheck">&#10003;</span> Max 2 accounts per manager for dedicated attention</li>
+    </ul>
+    <div class="hero-badges">
+      <div class="hero-badge-box">
+        <img src="https://www.growisto.com/wp-content/uploads/2026/02/spn-verified-partner-1-1.webp" alt="Amazon SPN Verified Partner">
+      </div>
+      <div class="hero-badge-box">
+        <img src="https://www.growisto.com/wp-content/uploads/2026/02/amazon-ads-verified-partner.png" alt="Amazon Ads Verified Partner">
+      </div>
+      <div class="hero-badge-box"><span class="badge-num">50+</span>&nbsp;<span class="badge-lbl">Certified Experts</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>Find Out How Much More Profit You Could Be Making</h3>
+    <input class="hinput" type="text" placeholder="Your Name*">
+    <input class="hinput" type="email" placeholder="Work Email*">
+    <input class="hinput" type="tel" placeholder="Phone Number*">
+    <input class="hinput" type="text" placeholder="Amazon Storefront Link*">
+    <button class="hbtn">Schedule a 30-min free consultation call</button>
+    <p class="hbtn-note">We'll respond within 24 hours</p>
+  </div>
+</div></section>
+
+<!-- CLIENTS -->
+<section class="clients"><div class="sec-inner">
+  <h2 class="sec-title">Amazon Brands That Trust Our PPC Agency</h2>
+  <div class="logos-grid">
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2025/11/Puma-Logo.png" alt="Puma"></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2026/02/GuruNanda-Logo.png" alt="GuruNanda"></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2026/02/Mayorga-1.png" alt="Mayorga Organics"></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2023/09/msi-2-150x150.jpg" alt="MSI"></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2026/01/Wella-1-1.png" alt="Wella Professionals"></div>
+  </div>
+  <div class="logos-grid" style="margin-top:14px">
+    <div class="logo-box"><span style="font-size:12px;font-weight:800;color:#1a1a2e;letter-spacing:.04em">YT<br><span style="font-size:10px;font-weight:600">YO TREASURE</span></span></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2026/02/GNC-1.png" alt="GNC Live Well"></div>
+    <div class="logo-box"><span style="font-size:14px;font-weight:700;color:#00a98f">m<span style="font-size:13px">caffeine</span><sup style="font-size:8px">&#174;</sup></span></div>
+    <div class="logo-box"><span style="font-size:12px;font-weight:600;letter-spacing:.06em;color:#333">JEAN RISH</span></div>
+    <div class="logo-box"><img src="https://www.growisto.com/wp-content/uploads/2026/01/HUL-1.png" alt="Unilever"></div>
+  </div>
+</div></section>
+
+
+<!-- SIGNS YOUR ADS ARE UNDERPERFORMING — advertising-specific, no equivalent on other pages -->
+<section style="background:#fff;padding:64px 0;border-top:1px solid #eee"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; advertising-specific red flags. No equivalent on consulting or SEO pages.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">Signs Your Amazon Ads Are Underperforming</h2>
+  <p style="text-align:center;font-size:14.5px;color:#666;margin-bottom:40px;max-width:680px;margin-left:auto;margin-right:auto">Most of these problems are invisible in standard reporting. They only show up when you look at the right data.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Rising costs, no rank improvement</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">ACoS improves but organic rankings don&#8217;t move</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Ads are generating sales but not building the ranking signals that reduce your long-term paid dependency. The organic flywheel isn&#8217;t spinning.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Search term bleed</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Budget consumed by irrelevant search terms</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Without weekly harvesting and a tight negative keyword protocol, campaigns quietly drain budget on searches that will never convert.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Low new-to-brand rate</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">You&#8217;re paying to retain customers you&#8217;d keep anyway</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Most of your ad sales go to repeat buyers. Campaigns aren&#8217;t acquiring new customers. Your new-to-brand rate should be tracked per campaign type.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">TACoS above benchmark</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">ACoS looks fine but TACoS is 20%+</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Ads are carrying all the revenue load because organic rank isn&#8217;t growing alongside them. The two strategies are running in parallel, not compounding.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">No campaign architecture</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Campaigns were set up once and never restructured</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">One broad campaign type doing all the work. No separation by funnel stage, match type, or margin threshold. Performance is capped by structure, not budget.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Siloed strategy</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Ads and SEO targeting different keywords</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Sponsored ads aren&#8217;t reinforcing organic rank, and organic rankings aren&#8217;t informing which keywords to bid on. The flywheel never starts.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- STATS -->
+<section class="stats"><div class="sec-inner">
+  <h2 class="sec-title">Our Amazon Advertising Results</h2>
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-num">$2B+</div><div class="stat-label">Revenue Managed Across Amazon</div></div>
+    <div class="stat-card"><div class="stat-num">$6M+</div><div class="stat-label">Total Ad Spend Managed Per Quarter</div></div>
+    <div class="stat-card"><div class="stat-num">56%</div><div class="stat-label">The average ACoS decreased for brands engaged with us for 18 months</div></div>
+    <div class="stat-card"><div class="stat-num">100+</div><div class="stat-label">Brands Scaled on Amazon</div></div>
+  </div>
+  <div class="award-card">
+    <div class="award-icon">&#127942;</div>
+    <div class="award-meta">
+      <div class="award-meta-cat">Global expansion</div>
+      <div class="award-meta-year">Finalist 2024</div>
+      <div class="award-meta-name">Amazon Ads Partner Awards</div>
+    </div>
+    <div class="award-text">
+      <h4>Amazon Ads Partner Awards Finalist</h4>
+      <p>Recognized in the Global Expansion category &#8212; one of the few agencies shortlisted globally.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- WHY CHOOSE -->
+<section class="why-choose">
+  <div class="why-header">
+    <h2>Why Choose Growisto?</h2>
+    <p>Why leading brands choose our full-spectrum approach over traditional agencies</p>
+  </div>
+  <div class="why-inner">
+    <div class="why-col-header-row">
+      <div class="why-col-head green">Growisto</div>
+      <div class="why-col-head red">Typical Amazon Agencies</div>
+    </div>
+    <div class="why-cols">
+      <div class="why-col grow">
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Dedicated Strategic Team</div><div class="why-item-desc">Each account managed by maximum 2&#8211;3 team members, giving you 4&#8211;8x more strategic attention and faster turnaround on optimizations.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> PPC and SEO Managed From the Same Team</div><div class="why-item-desc">Ad-driven sales velocity is a direct A9/A10 ranking signal. We manage both strategies together so every campaign builds organic rank instead of competing with it. TACoS decreases as organic improves.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Amazon Marketing Cloud (AMC) Attribution</div><div class="why-item-desc">Most agencies can&#8217;t access AMC. We use it to show new-to-brand customer rate, audience overlap, and full path-to-purchase data &#8212; not just last-click ACoS.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Profitability-First Growth Strategy</div><div class="why-item-desc">Optimize for margins and TACoS. SKU-level profitability analysis ensures revenue growth translates to actual profit.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Category-Specific Expertise</div><div class="why-item-desc">300+ accounts in beauty, fashion, food &amp; beverage. We understand your unique buying patterns and conversion drivers.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> AI-First Reporting &amp; Analysis</div><div class="why-item-desc">Access to advanced AI-powered tools (AMC, Brand Analytics) for SKU-level profitability tracking and competitor insights.</div></div>
+      </div>
+      <div class="why-col typ">
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Shared Resources</div><div class="why-item-desc">One account manager handles 10&#8211;20+ brands, resulting in delayed responses and generic strategies.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Ads and SEO Managed Separately</div><div class="why-item-desc">PPC and organic strategies are set independently. Campaigns cannibalize organic rank. TACoS doesn&#8217;t improve even as spend grows because the two don&#8217;t compound.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> No AMC Access &#8212; Surface-Level Reporting Only</div><div class="why-item-desc">Restricted to basic Seller Central data. No new-to-brand attribution, no audience analysis, no path-to-purchase insight &#8212; just ACoS and spend.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Revenue-Only Focus</div><div class="why-item-desc">Celebrate top-line sales growth without tracking actual profitability impact on the business.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Generic Tactics Across Categories</div><div class="why-item-desc">Missing category-specific opportunities that impact your bottom line by using generic, non-specialised tactics.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Limited Data &amp; Reporting Access</div><div class="why-item-desc">Restricted access to advanced tools results in surface-level metrics without deep profitability or competitive context.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MID CTA -->
+<section class="mid-cta"><div class="sec-inner">
+  <div class="mid-cta-box">
+    <div class="mid-cta-left">
+      <h2>Get a Free Amazon Advertising Audit</h2>
+      <p>Get a complimentary Amazon account audit revealing exactly where you're losing revenue and how to fix it</p>
+      <div class="mid-cta-checklist">
+        <span class="mid-cta-check">Campaign Architecture Review</span>
+        <span class="mid-cta-check">Wasted Spend Analysis</span>
+        <span class="mid-cta-check">7 Days Delivery</span>
+        <span class="mid-cta-check">100% Confidential</span>
+      </div>
+    </div>
+    <div>
+      <input class="hinput" style="background:#fff" type="text" placeholder="Your Name*">
+      <input class="hinput" style="background:#fff" type="email" placeholder="Work Email*">
+      <input class="hinput" style="background:#fff" type="tel" placeholder="Phone Number*">
+      <input class="hinput" style="background:#fff" type="text" placeholder="Amazon Storefront Link*">
+      <button class="hbtn">Claim Your Free Audit</button>
+      <p class="hbtn-note" style="color:rgba(255,255,255,.5)">We'll respond within 24 hours</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- CASE STUDIES -->
+<section class="case-studies"><div class="sec-inner">
+  <h2 class="sec-title">How We've Grown Amazon Brands Through Advertising</h2>
+  <div class="case-eyebrow"><span>Case Studies</span></div>
+  <div class="cases-row">
+    <div class="slider-arrow">&#8249;</div>
+    <div class="case-cards-track">
+
+      <div class="case-card">
+        <div class="case-card-top teal">
+          <div class="case-cat"><span style="font-size:14px">&#128197;</span>&nbsp;Activewear</div>
+          <img class="case-brand-logo" src="https://www.growisto.com/wp-content/uploads/2026/02/nobero.png" alt="Nobero">
+        </div>
+        <div class="case-body">
+          <h3><span class="hl-teal">378% YoY</span> Ad Sales Growth with Full-Funnel Brand Building</h3>
+          <p>Nobero, a homegrown fashion athleisure brand, faced low brand share of voice, premium pricing challenges, niche portfolio limitations, and seasonality-dependent growth with 62% of sales concentrated in winter months.</p>
+          <div class="results-box">
+            <div class="results-label">Results</div>
+            <div class="results-nums">
+              <div><div class="rn-val">+378%</div><div class="rn-lbl">YoY ad sales growth</div></div>
+              <div><div class="rn-val">+560%</div><div class="rn-lbl">Increase in ad orders</div></div>
+              <div><div class="rn-val">#1</div><div class="rn-lbl">New customer acquisition</div></div>
+            </div>
+          </div>
+          <div class="strat-box">
+            <div class="strat-title">Strategic Approach</div>
+            <div class="strat-grid">
+              <div class="si">Built awareness through strategic Sponsored Brand Video targeting travel affinity audiences</div>
+              <div class="si">Drove consideration with 367% growth in glance views share</div>
+              <div class="si">Optimized conversions with Drona (AI automation) and early seasonal planning</div>
+              <div class="si">Cultivated loyalty with 206% growth in repeat customers &#8212; results at every funnel stage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-top warm">
+          <div class="case-cat"><span style="font-size:14px">&#11088;</span>&nbsp;Oral Care</div>
+          <img class="case-brand-logo" src="https://www.growisto.com/wp-content/uploads/2026/02/GuruNanda-Logo.png" alt="GuruNanda">
+        </div>
+        <div class="case-body">
+          <h3>Category-Specific Advertising Playbook Scales Brand from <span class="hl">$1M to $50M+</span></h3>
+          <p>GuruNanda needed a strategic advertising partner to scale from $1M to become the #1 oil pulling brand. The growth was driven entirely by category-specific ad strategy and international expansion through Amazon advertising.</p>
+          <div class="results-box">
+            <div class="results-label">Results</div>
+            <div class="results-nums">
+              <div><div class="rn-val">$1M&#8594;$5M</div><div class="rn-lbl">First 2 years via ads</div></div>
+              <div><div class="rn-val">$50M+</div><div class="rn-lbl">Annual revenue</div></div>
+              <div><div class="rn-val">6+</div><div class="rn-lbl">Markets via DSP</div></div>
+            </div>
+          </div>
+          <div class="strat-box">
+            <div class="strat-title">Strategic Approach</div>
+            <div class="strat-grid">
+              <div class="si">Category-specific Sponsored Products targeting competitor and category ASINs</div>
+              <div class="si">Sponsored Brand Video driving upper-funnel awareness in oral care</div>
+              <div class="si">DSP campaigns for international market entry across 6+ markets</div>
+              <div class="si">AMC attribution to track new-to-brand acquisition at category level</div>
+            </div>
+          </div>
+        </div>
+      </div>
+              <div><div class="rn-val">+32%</div><div class="rn-lbl">Increase in ad orders</div></div>
+              <div><div class="rn-val">18k+</div><div class="rn-lbl">New customer acquisition</div></div>
+            </div>
+          </div>
+          <div class="strat-box">
+            <div class="strat-title">Strategic Approach</div>
+            <div class="strat-grid">
+              <div class="si">Developed custom automation tool for large-scale content optimization</div>
+              <div class="si">Introduced brand gating on top-performing listings</div>
+              <div class="si">Launched targeted review email campaigns</div>
+              <div class="si">Implemented structured listing SEO strategy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="slider-arrow">&#8250;</div>
+  </div>
+</div></section>
+
+<!-- TESTIMONIALS — advertising-specific, US brand first -->
+<section class="testimonials"><div class="sec-inner">
+  <h2 class="sec-title" style="font-size:22px;margin-bottom:28px">What Amazon Brands Say About Our PPC Management</h2>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="slider-arrow">&#8249;</div>
+    <div class="testi-grid">
+      <div class="testi-card" style="background:#f5fffe;border-color:#c8eae6">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/02/Ankit-Madogaria-Puma.jpeg" alt="Maria Uspenski">
+        <div class="testi-name">Maria Uspenski &#127482;&#127480;</div>
+        <div class="testi-role">CEO, The Tea Spot</div>
+        <p class="testi-text">&#8220;We have been most pleased with Growisto&#8217;s handling of our brand on Amazon. Their understanding and expertise on the digital platforms required to achieve this growth are most solid. Our weekly engagements are thorough, to the point, and review every aspect of the results achieved.&#8221;</p>
+      </div>
+      <div class="testi-card">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/01/Puneet-Nanda_Gurunanda.jpeg" alt="Puneet Nanda">
+        <div class="testi-name">Puneet Nanda</div>
+        <div class="testi-role">CEO, GuruNanda</div>
+        <p class="testi-text">&#8220;Consistent pro-activeness and constant innovation are two defining qualities that the Growisto team has always exhibited.&#8221;</p>
+      </div>
+      <div class="testi-card">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/02/balasatish-nobero-150x150.jpeg" alt="Bala Satish">
+        <div class="testi-name">Bala Satish</div>
+        <div class="testi-role">Co-Founder, Nobero</div>
+        <p class="testi-text">&#8220;Growisto&#8217;s right strategy at the right time and precise execution with data-driven approach helped us in the growth story of Amazon. There was a 176% growth in ad sales from Q3 to Q4 and some of the top ranked SKUs in Amazon.&#8221;</p>
+      </div>
+    </div>
+    <div class="slider-arrow">&#8250;</div>
+  </div>
+</div></section>
+
+<!-- FREE ANALYSIS CTA -->
+<div class="free-analysis"><div class="sec-inner">
+  <p>The same account analysis we use for brands managing $2B+ in Amazon revenue&#8212;yours free</p>
+  <button class="fa-btn">Get Your Free Analysis</button>
+</div></div>
+
+
+<!-- ADVERTISING FLYWHEEL — unique to ads page, explains PPC→organic mechanism -->
+<section style="background:#f5fffe;padding:64px 0;border-top:1px solid #c8eae6"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; explains how PPC builds organic rank. Unique to this page.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">The Amazon Advertising Flywheel</h2>
+  <p style="text-align:center;font-size:14.5px;color:#555;margin-bottom:40px;max-width:720px;margin-left:auto;margin-right:auto">Most agencies manage campaigns in isolation. We manage PPC alongside SEO so every ad dollar builds a compounding organic asset.</p>
+  <div style="display:flex;align-items:center;gap:0;max-width:900px;margin:0 auto">
+    <div style="flex:1;background:#fff;border:2px solid #c8eae6;border-radius:12px;padding:24px;text-align:center">
+      <div style="font-size:32px;margin-bottom:10px">&#128226;</div>
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Step 1</div>
+      <div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:6px">Ad-Driven Sales</div>
+      <p style="font-size:12.5px;color:#666;line-height:1.5">Sponsored Products and DSP campaigns generate sales velocity across your catalogue</p>
+    </div>
+    <div style="font-size:24px;color:#367588;padding:0 12px;flex-shrink:0">&#8594;</div>
+    <div style="flex:1;background:#fff;border:2px solid #c8eae6;border-radius:12px;padding:24px;text-align:center">
+      <div style="font-size:32px;margin-bottom:10px">&#128200;</div>
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Step 2</div>
+      <div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:6px">A9/A10 Signal</div>
+      <p style="font-size:12.5px;color:#666;line-height:1.5">Sales velocity signals product relevance to Amazon&#8217;s ranking algorithm</p>
+    </div>
+    <div style="font-size:24px;color:#367588;padding:0 12px;flex-shrink:0">&#8594;</div>
+    <div style="flex:1;background:#fff;border:2px solid #c8eae6;border-radius:12px;padding:24px;text-align:center">
+      <div style="font-size:32px;margin-bottom:10px">&#128269;</div>
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Step 3</div>
+      <div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:6px">Organic Rank Improves</div>
+      <p style="font-size:12.5px;color:#666;line-height:1.5">Higher organic rank generates free traffic alongside paid campaigns</p>
+    </div>
+    <div style="font-size:24px;color:#367588;padding:0 12px;flex-shrink:0">&#8594;</div>
+    <div style="flex:1;background:#051441;border:2px solid #051441;border-radius:12px;padding:24px;text-align:center">
+      <div style="font-size:32px;margin-bottom:10px">&#128640;</div>
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;color:#4dd9ac;margin-bottom:6px">Result</div>
+      <div style="font-size:14px;font-weight:700;color:#fff;margin-bottom:6px">TACoS Decreases</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,.7);line-height:1.5">Freed budget reinvests into campaigns &#8212; the flywheel compounds</p>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:13.5px;color:#888;margin-top:28px;font-style:italic">Brands we manage for 18+ months see an average 56% ACoS reduction &#8212; not just from bid optimization, but from organic rank improving alongside advertising.</p>
+</div></section>
+
+<!-- WHICH AD TYPE — decision guide, unique to ads page -->
+<section style="background:#fff;padding:64px 0;border-top:1px solid #eee"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; buyers arrive not knowing SP vs SB vs DSP. Answers a real pre-purchase question.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">Which Amazon Ad Type Is Right for You?</h2>
+  <p style="text-align:center;font-size:14.5px;color:#666;margin-bottom:36px;max-width:680px;margin-left:auto;margin-right:auto">Most brands need a combination. Here&#8217;s how each type works and when to use it.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;border-top:4px solid #fb673b">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#fb673b;margin-bottom:10px">Capture demand</div>
+      <h3 style="font-size:16px;font-weight:700;color:#051441;margin-bottom:10px">Sponsored Products</h3>
+      <p style="font-size:13px;color:#666;line-height:1.6;margin-bottom:14px">The core of any Amazon stack. Appears in search results and on product pages. Target keywords, categories, and competitor ASINs.</p>
+      <div style="font-size:12.5px;color:#367588;font-weight:600">Best for: Driving conversions from buyers actively searching</div>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;border-top:4px solid #367588">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:10px">Build brand</div>
+      <h3 style="font-size:16px;font-weight:700;color:#051441;margin-bottom:10px">Sponsored Brands</h3>
+      <p style="font-size:13px;color:#666;line-height:1.6;margin-bottom:14px">Headline and video ads that appear at the top of search. Builds brand visibility and awareness beyond individual ASINs.</p>
+      <div style="font-size:12.5px;color:#367588;font-weight:600">Best for: Category ownership and brand building</div>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;border-top:4px solid #1e6b5a">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#1e6b5a;margin-bottom:10px">Retarget + conquer</div>
+      <h3 style="font-size:16px;font-weight:700;color:#051441;margin-bottom:10px">Sponsored Display</h3>
+      <p style="font-size:13px;color:#666;line-height:1.6;margin-bottom:14px">Retarget product page visitors and cart abandoners. Conquest competitor product pages. Defend your listings against competitive placements.</p>
+      <div style="font-size:12.5px;color:#1e6b5a;font-weight:600">Best for: Retargeting and competitive defence</div>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;border-top:4px solid #051441">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#051441;margin-bottom:10px">Programmatic reach</div>
+      <h3 style="font-size:16px;font-weight:700;color:#051441;margin-bottom:10px">Amazon DSP</h3>
+      <p style="font-size:13px;color:#666;line-height:1.6;margin-bottom:14px">Reach Amazon audiences on and off the platform. Access first-party purchase data. Attribution via Amazon Marketing Cloud. Upper-funnel and retargeting at scale.</p>
+      <div style="font-size:12.5px;color:#051441;font-weight:600">Best for: Brands with $10K+/mo spend and upper-funnel goals</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SERVICES TABBED -->
+<section class="services"><div class="sec-inner">
+  <h2 class="svc-title"><span>Full-Stack</span> Amazon PPC Management Services</h2>
+  <p class="svc-sub-text">From campaign architecture to bid optimization to DSP and beyond &#8212; we cover the full Amazon advertising stack so nothing is left to chance. All our Amazon ads management services are built to work alongside your organic SEO, not independently of it.</p>
+  <div class="svc-layout">
+    <ul class="svc-tabs" id="svcTabs">
+      <li class="svc-tab active" onclick="switchTab(0)">Sponsored Products Management</li>
+      <li class="svc-tab" onclick="switchTab(1)">Sponsored Brands &amp; Sponsored Display</li>
+      <li class="svc-tab" onclick="switchTab(2)">Amazon DSP (Demand-Side Platform)</li>
+      <li class="svc-tab" onclick="switchTab(3)">Campaign Architecture &amp; Restructuring</li>
+      <li class="svc-tab" onclick="switchTab(4)">Listing Optimization for Ad Performance</li>
+      <li class="svc-tab" onclick="switchTab(5)">Reporting, Analytics &amp; Strategic Reviews</li>
+    </ul>
+    <div class="svc-panel" id="svcPanel">
+      <h3>Sponsored Products Management</h3>
+      <p class="svc-panel-desc">Build campaigns that capture high-intent demand, protect margin, and reinforce organic rank &#8212; not just spend your budget.</p>
+      <h4>Services:</h4>
+      <ul>
+        <li>Full campaign architecture build or restructure for existing accounts</li>
+        <li>Keyword research combining search volume data with buyer sentiment from reviews and Q&amp;As</li>
+        <li>Match type strategy across exact, phrase, and broad with dedicated negative keyword protocols</li>
+        <li>Search term harvesting on a defined weekly cadence</li>
+        <li>Bid optimization based on ACoS targets and margin thresholds per product</li>
+        <li>Integration with organic keyword data so sponsored and organic targeting reinforce each other</li>
+      </ul>
+    </div>
+  </div>
+  <div class="svc-cta-row">
+    <p>Start with one high-impact service or go full-funnel. We&#8217;ll help you choose the right approach.</p>
+    <button class="svc-cta-btn">Start Your Account Management Journey</button>
+  </div>
+</div></section>
+
+<!-- MARKETPLACES -->
+<section class="marketplaces"><div class="sec-inner">
+  <h2 class="sec-title" style="margin-bottom:10px">Amazon Marketplaces We Run Advertising Campaigns In</h2>
+  <p style="text-align:center;font-size:14px;color:#666;margin-bottom:28px">Global expertise across major Amazon marketplaces to expand your reach</p>
+  <div class="mkt-pills">
+    <div class="mkt-arrow">&#8249;</div>
+    <div class="mkt-pill"><span style="font-size:18px">&#127468;&#127463;</span> UK</div>
+    <div class="mkt-pill"><span style="font-size:18px">&#127470;&#127475;</span> India</div>
+    <div class="mkt-pill"><span style="font-size:18px">&#127482;&#127480;</span> United States</div>
+    <div class="mkt-pill"><span style="font-size:18px">&#127465;&#127466;</span> Germany</div>
+    <div class="mkt-arrow">&#8250;</div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+
+<!-- PRICING — PAA target -->
+<section style="background:#f5fffe;padding:72px 0;border-top:1px solid #c8eae6"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; PAA #3: &#8216;How much does Amazon PPC agency cost?&#8217; AIO covers the two pricing models.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:36px">How Much Does Amazon PPC Management Cost?</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start">
+    <div>
+      <p style="font-size:14.5px;color:#444;line-height:1.75;margin-bottom:24px">Two standard pricing models are used across most Amazon PPC management agencies:</p>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:20px">
+          <div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:6px">Percentage of Ad Spend</div>
+          <div style="font-size:20px;font-weight:800;color:#fb673b;margin-bottom:6px">8%&#8211;15% <span style="font-size:13px;font-weight:500;color:#888">of monthly spend</span></div>
+          <p style="font-size:13px;color:#555;line-height:1.55">Most common model. Aligns cost with spend volume. Risk: incentivises agencies to increase your spend rather than improve your efficiency.</p>
+        </div>
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:20px">
+          <div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:6px">Flat Monthly Retainer</div>
+          <div style="font-size:20px;font-weight:800;color:#fb673b;margin-bottom:6px">Fixed fee <span style="font-size:13px;font-weight:500;color:#888">based on scope</span></div>
+          <p style="font-size:13px;color:#555;line-height:1.55">Common for full-service or higher-volume accounts. Predictable cost regardless of spend fluctuations. Better alignment for profitability-focused brands.</p>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff;border:2px solid #c8eae6;border-radius:12px;padding:32px 28px">
+      <h3 style="font-size:18px;font-weight:700;color:#051441;margin-bottom:8px">Growisto Amazon PPC Management</h3>
+      <div style="font-size:26px;font-weight:800;color:#fb673b;margin-bottom:6px">Scoped per account <span style="font-size:13px;font-weight:500;color:#888">&#8212; based on actual work</span></div>
+      <p style="font-size:13.5px;color:#666;margin-bottom:20px;line-height:1.6">We scope every engagement based on the work required &#8212; not a percentage that grows automatically with your spend. An agency on a % model has a financial incentive to keep your spend high, even if lower spend with better structure would improve your TACoS.</p>
+      <div style="background:#f5fffe;border-radius:8px;padding:14px 16px;margin-bottom:20px">
+        <p style="font-size:12.5px;color:#367588;font-weight:600;margin-bottom:8px">What a 30-min account audit covers:</p>
+        <ul style="list-style:none;padding:0">
+          <li style="font-size:12.5px;color:#444;margin-bottom:5px;display:flex;gap:8px"><span style="color:#009689;font-weight:700">&#10003;</span> Current campaign structure and architecture gaps</li>
+          <li style="font-size:12.5px;color:#444;margin-bottom:5px;display:flex;gap:8px"><span style="color:#009689;font-weight:700">&#10003;</span> Wasted spend analysis and quick wins</li>
+          <li style="font-size:12.5px;color:#444;margin-bottom:5px;display:flex;gap:8px"><span style="color:#009689;font-weight:700">&#10003;</span> TACoS trend and organic rank correlation</li>
+          <li style="font-size:12.5px;color:#444;display:flex;gap:8px"><span style="color:#009689;font-weight:700">&#10003;</span> Realistic scope and engagement structure</li>
+        </ul>
+      </div>
+      <button style="width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:14px;font-family:Poppins,sans-serif;font-size:14px;font-weight:600;cursor:pointer">Book a Free 30-Min Advertising Audit</button>
+    </div>
+  </div>
+</div></section>
+
+<!-- OTHER AMAZON SERVICES ACCORDION -->
+<section style="background:#fff;padding:72px 0;border-top:1px solid #eee"><div style="max-width:1200px;margin:0 auto;padding:0 40px">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; missing from live page. All Amazon LOP pages cross-linked.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:36px">Our Other Amazon Services</h2>
+  <div id="adsAccordion">
+    <div style="border-bottom:1px solid #e0e0e0">
+      <div onclick="toggleAdsAcc(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer"><strong style="font-size:15px;font-weight:700;color:#1a1a2e">Amazon Marketing Services</strong><span style="font-size:16px;color:#555">&#8896;</span></div>
+      <div style="padding:4px 0 18px;font-size:14px;color:#444;line-height:2">
+        <a href="/amazon-marketing/" style="color:#1a1a2e;text-decoration:none">Amazon Marketing Agency</a> |
+        <a href="/amazon-marketing/content-creation/" style="color:#1a1a2e;text-decoration:none">Amazon SEO Services</a> |
+        <a href="/amazon-marketing/marketplace-consulting-services/" style="color:#1a1a2e;text-decoration:none">Amazon Consulting Services</a> |
+        <a href="/amazon-marketing/account-management/" style="color:#1a1a2e;text-decoration:none">Amazon Account Management</a> |
+        <a href="/amazon-marketing/market-entry-strategy/" style="color:#1a1a2e;text-decoration:none">Amazon Product Launch</a>
+      </div>
+    </div>
+    <div style="border-bottom:1px solid #e0e0e0">
+      <div onclick="toggleAdsAcc(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer"><strong style="font-size:15px;font-weight:700;color:#1a1a2e">Listing &amp; Content Optimisation</strong><span style="font-size:16px;color:#555">&#8897;</span></div>
+      <div style="display:none;padding:4px 0 18px;font-size:14px;color:#444;line-height:2">
+        <a href="/amazon-marketing/amazon-listing-optimization-service/" style="color:#1a1a2e;text-decoration:none">Amazon Listing Optimization</a> |
+        <a href="/amazon-marketing/amazon-a-plus-content-services/" style="color:#1a1a2e;text-decoration:none">A+ Content Writing &amp; Design</a>
+      </div>
+    </div>
+    <div style="border-bottom:1px solid #e0e0e0">
+      <div onclick="toggleAdsAcc(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer"><strong style="font-size:15px;font-weight:700;color:#1a1a2e">Seller &amp; Vendor Support</strong><span style="font-size:16px;color:#555">&#8897;</span></div>
+      <div style="display:none;padding:4px 0 18px;font-size:14px;color:#444;line-height:2">
+        <a href="/amazon-marketing/amazon-seller-central-consultant/" style="color:#1a1a2e;text-decoration:none">Amazon Seller Central Consulting</a> |
+        <a href="/amazon-marketing/amazon-vendor-central-consultant/" style="color:#1a1a2e;text-decoration:none">Amazon Vendor Central Management</a>
+      </div>
+    </div>
+    <div style="border-bottom:1px solid #e0e0e0">
+      <div onclick="toggleAdsAcc(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer"><strong style="font-size:15px;font-weight:700;color:#1a1a2e">US Cities We Serve</strong><span style="font-size:16px;color:#555">&#8897;</span></div>
+      <div style="display:none;padding:4px 0 18px;font-size:14px;color:#444;line-height:2">
+        <a href="/amazon-marketing-in-new-york" style="color:#1a1a2e;text-decoration:none">New York</a> | <a href="/amazon-marketing-in-san-diego" style="color:#1a1a2e;text-decoration:none">San Diego</a> | <a href="/amazon-marketing-in-phoenix" style="color:#1a1a2e;text-decoration:none">Phoenix</a> | <a href="/amazon-marketing-in-seattle" style="color:#1a1a2e;text-decoration:none">Seattle</a> | <a href="/amazon-marketing-in-chicago" style="color:#1a1a2e;text-decoration:none">Chicago</a> | <a href="/amazon-marketing-in-atlanta" style="color:#1a1a2e;text-decoration:none">Atlanta</a> | <a href="/amazon-marketing-in-houston" style="color:#1a1a2e;text-decoration:none">Houston</a> | <a href="/amazon-marketing-in-boston" style="color:#1a1a2e;text-decoration:none">Boston</a> | <a href="/amazon-marketing-in-miami" style="color:#1a1a2e;text-decoration:none">Miami</a> | <a href="/amazon-marketing-in-washington/" style="color:#1a1a2e;text-decoration:none">Washington</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="faq"><div class="faq-inner">
+  <h2 class="faq-title">Common Questions About Amazon PPC Management</h2>
+  <div class="faq-item open"><div class="faq-q">What does an Amazon advertising agency do?</div><div class="faq-a">An Amazon advertising agency manages and optimises your complete Amazon ads stack &#8212; including Sponsored Products, Sponsored Brands, Sponsored Display, and DSP campaigns. Beyond campaign management, a full-service agency like Growisto connects advertising strategy to organic SEO, listing quality, and overall profitability metrics like TACoS.</div></div>
+  <div class="faq-item"><div class="faq-q">Who is this Amazon advertising service for?</div><div class="faq-a">Our Amazon advertising services are designed for brands already selling on Amazon that want to scale profitably &#8212; particularly those spending $5,000+ per month on ads, managing 50+ SKUs, or struggling with rising ACoS and TACoS despite growing ad spend.</div></div>
+  <div class="faq-item"><div class="faq-q">How is Growisto different from other Amazon PPC agencies?</div><div class="faq-a">Three main differences: We manage a maximum of 2 accounts per manager (most agencies handle 10&#8211;20), we optimise for TACoS and profitability not just ACoS and revenue, and we connect advertising strategy to organic SEO and listing quality so campaigns compound rather than cannibalize organic rank.</div></div>
+  <div class="faq-item"><div class="faq-q">Do you manage all types of Amazon ads including DSP?</div><div class="faq-a">Yes. We manage the full advertising stack: Sponsored Products, Sponsored Brands (video and non-video), Sponsored Display, Amazon DSP (upper-funnel programmatic), and Amazon Marketing Cloud (AMC) for attribution and audience analysis.</div></div>
+  <div class="faq-item"><div class="faq-q">How do you measure success in Amazon advertising?</div><div class="faq-a">We track TACoS (Total ACoS) as the primary profitability metric &#8212; not just ACoS. This means we measure advertising performance in the context of total sales, including organic. We also track new-to-brand customer acquisition rate, contribution margin per ASIN, and organic rank movement alongside paid metrics.</div></div>
+  <div class="faq-item"><div class="faq-q">What kind of results can I expect and in what timeframe?</div><div class="faq-a">Initial improvements in campaign structure and wasted spend are typically visible within the first 4&#8211;6 weeks. Meaningful TACoS improvement and organic rank gains from aligned advertising strategy usually appear within 90 days. Long-term compounding of organic and paid results builds over 6&#8211;18 months.</div></div>
+  <div class="faq-item"><div class="faq-q">How much does Amazon advertising cost?</div><div class="faq-a">Growisto&#8217;s Amazon advertising management is scoped per account based on ad spend under management, number of ASINs, and the breadth of services required. We don&#8217;t use fixed percentage-of-spend models &#8212; we scope engagements based on the work required to deliver results. The fastest way to get an accurate picture is a 30-minute account audit call.</div></div>
+  <div class="faq-item"><div class="faq-q">Can you reduce ad spend while increasing performance?</div><div class="faq-a">Yes &#8212; in many accounts we find significant wasted spend in the first audit. Common issues include over-matched broad keywords, uncontrolled product targeting, and campaigns without negative keyword protocols. Reducing waste typically improves both ACoS and TACoS before any budget increase is needed.</div></div>
+  <div class="faq-item"><div class="faq-q">Do you handle keyword research and campaign optimization?</div><div class="faq-a">Yes. Keyword research at Growisto combines Ahrefs search volume data, Amazon search query data, Brand Analytics search frequency rank, and buyer sentiment analysis from reviews and Q&amp;As. Campaign optimization includes weekly search term harvesting, monthly campaign architecture reviews, and bid changes tied to margin thresholds per product.</div></div>
+  <div class="faq-item"><div class="faq-q">How does onboarding work with your Amazon advertising agency?</div><div class="faq-a">Onboarding starts with a full account audit covering campaign structure, keyword coverage, TACoS trends, wasted spend, and competitive benchmarks. We build an action plan with prioritised recommendations, present it to your team, and begin execution within the first 2 weeks of engagement.</div></div>
+  <div class="faq-item"><div class="faq-q">Do you support multiple marketplaces and global campaigns?</div><div class="faq-a">Yes. We manage Amazon advertising across US, UK, India, and Germany marketplaces. Global campaigns require marketplace-specific keyword research, bid strategies, and budgeting &#8212; we handle each marketplace with a dedicated strategy, not a copy-paste of your primary market setup.</div></div>
+  <div class="faq-item"><div class="faq-q">Is PPC better than SEO on Amazon?</div><div class="faq-a">Neither is better &#8212; they compound each other. Ad-driven sales velocity is a direct A9/A10 ranking signal. Higher organic rank reduces your dependence on paid traffic and lowers TACoS over time. The brands with the best long-term economics run PPC and SEO from the same team so they reinforce each other instead of competing for the same keywords independently.</div></div>
+  <div class="faq-item"><div class="faq-q">Is PPC harder than SEO on Amazon?</div><div class="faq-a">They require different expertise. Amazon PPC requires real-time bid management, match type strategy, search term harvesting, and margin-level profitability analysis per ASIN. Amazon SEO requires keyword architecture, listing optimisation, and algorithm understanding. At Growisto, the same team manages both &#8212; which is why our campaigns consistently improve organic rank, not just spend budget.</div></div>
+  <div class="faq-item"><div class="faq-q">How much does Amazon PPC management cost?</div><div class="faq-a">Two industry models: most agencies charge 8&#8211;15% of monthly ad spend, or a flat monthly retainer for higher-volume accounts. Growisto scopes per engagement based on the actual work required &#8212; not a percentage that grows automatically with your spend. An agency on a % model has a financial incentive to keep your spend high, even if better structure at lower spend would improve your TACoS. A 30-minute account audit call is the fastest way to get an accurate picture.</div></div>
+  <div class="faq-item"><div class="faq-q">What is Alexa for Shopping and how does it affect Amazon advertising?</div><div class="faq-a">Amazon&#8217;s AI shopping assistant (Alexa for Shopping, formerly Rufus) surfaces products through conversational queries, not just keyword search. Campaigns and listings built only for keyword search miss a growing share of discovery. We build Alexa for Shopping readiness into every campaign structure &#8212; benefit-first copy, complete attributes, and Q&amp;A content structured for AI citation.</div></div>
+  <div class="faq-item"><div class="faq-q">Why choose Growisto as your Amazon ads agency?</div><div class="faq-a">$6M+ in monthly ad spend managed, Amazon Ads Verified Partner, Amazon SPN Verified Partner, 56% average ACoS reduction for brands engaged 18+ months. We connect advertising to organic SEO, listing quality, and account health &#8212; with a maximum of 2 accounts per manager and full TACoS accountability.</div></div>
+  <p class="faq-contact" style="margin-top:24px">Still have questions? We&#8217;re here to help.<br><a href="mailto:growth@growisto.com">Email us at growth@growisto.com</a> | <a href="tel:+918828272657">Call us at +91 88282 72657 | +1-628-280-9076</a></p>
+</div></section>
+
+<!-- CONTACT -->
+<section class="contact"><div class="contact-inner">
+  <div class="contact-left">
+    <h2>Contact Us</h2>
+    <p>Get in touch with our team. We'd love to hear from you and discuss how we can help your business grow.</p>
+    <div class="contact-detail"><div class="contact-icon-box">&#9993;</div><div><div class="contact-lbl">Email US</div><div class="contact-val">growth@growisto.com</div></div></div>
+    <div class="contact-detail"><div class="contact-icon-box">&#128222;</div><div><div class="contact-lbl">Call US</div><div class="contact-val">+91 88282 72657 | +1-628-280-9076</div></div></div>
+  </div>
+  <div class="contact-form-box">
+    <p style="font-size:18px;font-weight:700;color:#051441;margin-bottom:18px">Send us a message</p>
+    <input class="cinput" type="text" placeholder="Your Name*">
+    <input class="cinput" type="email" placeholder="Work Email*">
+    <input class="cinput" type="tel" placeholder="Phone Number*">
+    <input class="cinput" type="text" placeholder="Amazon Storefront Link*">
+    <button class="cbtn">Contact Us</button>
+    <p class="cbtn-note">We'll respond within 24 hours</p>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="footer-inner">
+  <div class="footer-grid">
+    <div>
+      <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:12px">Partner</p>
+      <div class="footer-partners">
+        <div class="footer-partner-box"><img src="https://www.growisto.com/wp-content/uploads/2026/02/amazon-ads-verified-partner.png" alt="Amazon Ads Verified Partner"></div>
+        <div class="footer-partner-box"><span style="font-size:14px;font-weight:700;color:#f26a21">&#9658; GoKwik&#174;</span></div>
+        <div class="footer-partner-box"><span style="font-size:12px;font-weight:600;color:#555">Microsoft Partner</span></div>
+        <div class="footer-partner-box"><span style="font-size:14px;font-weight:800;color:#e01d2c">Razorpay</span></div>
+        <div class="footer-partner-box"><span style="font-size:11px;font-weight:700;color:#1a1a2e;text-align:center;line-height:1.3">SHOPIFY SELECT PARTNER</span></div>
+        <div class="footer-partner-box"><span style="font-size:13px;font-weight:700;color:#4caf50">snapmint</span></div>
+      </div>
+      <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#888;margin:18px 0 10px">Follow Us</p>
+      <div class="social-row">
+        <a class="social-icon" href="#">in</a>
+        <a class="social-icon" href="#" style="background:#e4405f">ig</a>
+        <a class="social-icon" href="#" style="background:#1da1f2">tw</a>
+      </div>
+    </div>
+    <div class="footer-links-wrap">
+      <div class="footer-col">
+        <h5>About Us</h5>
+        <ul><li><a href="#">Who We Are?</a></li><li><a href="#">Careers</a></li><li><a href="#">Clients</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">DPA</a></li><li><a href="#">Cookies</a></li><li><a href="#">Do Not Sell My Personal Information</a></li></ul>
+        <div class="sub-head">Our Locations</div>
+        <ul><li><a href="#">United States</a></li><li><a href="#">India</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <div class="sub-head">Shopify Services</div>
+        <ul><li><a href="#">Shopify Plus Development</a></li><li><a href="#">Shopify Development</a></li><li><a href="#">Shopify Expert Developer</a></li><li><a href="#">Shopify Theme Development</a></li><li><a href="#">Shopify Store Setup</a></li><li><a href="#">Shopify Migration</a></li><li><a href="#">Magento to Shopify Migration</a></li><li><a href="#">Headless Shopify Development</a></li></ul>
+        <div class="sub-head">Magento Services</div>
+        <ul><li><a href="#">Magento 1 to Magento 2</a></li><li><a href="#">WooCommerce to Magento</a></li><li><a href="#">Shopify to Magento Migration</a></li></ul>
+        <ul style="margin-top:8px"><li><a href="#">Headless Ecommerce</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <div class="sub-head">Amazon Marketing</div>
+        <ul><li><a href="#">Amazon Consulting</a></li><li><a href="#">Amazon SEO</a></li><li><a href="#">Amazon Ads Strategy</a></li><li><a href="#">Amazon Product Launch</a></li></ul>
+        <div class="sub-head">SEO, GEO &amp; AIO</div>
+        <div class="sub-head">Data Engineering &amp; Business Intelligence</div>
+        <div class="sub-head">Industries Served</div>
+        <ul><li><a href="#">Retail</a></li><li><a href="#">Electronics &amp; Home Appliances</a></li><li><a href="#">Industrial Products</a></li><li><a href="#">Technology</a></li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2024 Growisto Inc. All rights reserved.</div>
+</div></footer>
+
+<script>
+document.querySelectorAll(".faq-q").forEach(q=>{
+  q.addEventListener("click",()=>{
+    const item=q.closest(".faq-item"),open=item.classList.contains("open");
+    document.querySelectorAll(".faq-item").forEach(i=>i.classList.remove("open"));
+    if(!open)item.classList.add("open");
+  });
+});
+
+const svcData=[
+  {title:"Sponsored Products Management",desc:"Build campaigns that capture high-intent demand, protect margin, and reinforce organic rank &#8212; not just spend your budget.",items:["Full campaign architecture build or restructure for existing accounts","Keyword research combining search volume data with buyer sentiment from reviews and Q&As","Match type strategy across exact, phrase, and broad with dedicated negative keyword protocols","Search term harvesting on a defined weekly cadence","Bid optimization based on ACoS targets and margin thresholds per product","Integration with organic keyword data so sponsored and organic targeting reinforce each other"]},
+  {title:"Sponsored Brands & Sponsored Display",desc:"Build brand awareness and drive consideration across the Amazon funnel with non-search placements and video.",items:["Sponsored Brand campaigns targeting competitor and category keywords","Sponsored Brand Video for upper-funnel discovery and product storytelling","Sponsored Display for retargeting, category conquest, and brand defence","Custom creative briefs for SB and SBV ad assets","Audience-based targeting using Amazon's first-party data","Cross-campaign sequencing to move buyers from awareness to conversion"]},
+  {title:"Amazon DSP (Demand-Side Platform)",desc:"Reach Amazon audiences on and off the platform with programmatic advertising tied to real purchase signals.",items:["Amazon DSP campaign setup and ongoing management","Audience segment strategy using Amazon's first-party purchase data","Retargeting campaigns for product page visitors, cart abandoners, and past buyers","Competitor conquest targeting using category and brand audiences","DSP reporting using Amazon Marketing Cloud (AMC) attribution","Integration with Sponsored Ads for full-funnel measurement"]},
+  {title:"Campaign Architecture & Restructuring",desc:"Fix the structural problems that limit campaign performance before optimising individual bids and keywords.",items:["Full account audit identifying structural gaps and wasted spend","Campaign segmentation by match type, product line, and funnel stage","Budget allocation strategy across campaigns based on TACoS and margin targets","Negative keyword audit and ongoing protocol","Portfolio-level campaign hierarchy for clean reporting and control","Account restructuring roadmap with phased implementation"]},
+  {title:"Listing Optimization for Ad Performance",desc:"Ads can only do so much if the listing doesn't convert. We align listing quality with advertising strategy.",items:["Title and bullet optimization aligned to campaign keyword targets","Backend search term review and update","A+ Content and Brand Story alignment with advertising messaging","Conversion rate baseline analysis and improvement recommendations","Listing quality score monitoring and suppression resolution","Integration of organic keyword data from ads into listing copy"]},
+  {title:"Reporting, Analytics & Strategic Reviews",desc:"Performance data that connects ad spend to profitability — not just impressions and clicks.",items:["Weekly performance summaries with TACoS, ACoS, and spend tracking","Monthly strategic review calls with account leads","Amazon Marketing Cloud (AMC) reports for new-to-brand analysis","Search Query Performance Dashboard analysis for market share tracking","Competitor analysis using Brand Analytics data","Custom dashboards tailored to your reporting needs"]}
+];
+function switchTab(idx){
+  document.querySelectorAll(".svc-tab").forEach((t,i)=>t.classList.toggle("active",i===idx));
+  const d=svcData[idx];
+  document.getElementById("svcPanel").innerHTML="<h3>"+d.title+"</h3><p class='svc-panel-desc'>"+d.desc+"</p><h4>Services:</h4><ul>"+d.items.map(i=>"<li>"+i+"</li>").join("")+"</ul>";
+}
+
+function toggleAdsAcc(head) {
+  const items = document.querySelectorAll("#adsAccordion > div");
+  const thisBody = head.nextElementSibling;
+  const wasOpen = thisBody.style.display !== "none";
+  items.forEach(item => {
+    const sp = item.querySelector("div[onclick] span"); if(sp) sp.innerHTML = "&#8897;";
+    item.querySelector("div[onclick]").nextElementSibling.style.display = "none";
+  });
+  if (!wasOpen) {
+    thisBody.style.display = "block";
+    head.querySelector("span").innerHTML = "&#8896;";
+  }
+}
+document.addEventListener("DOMContentLoaded", function() {
+  const first = document.querySelector("#adsAccordion > div");
+  if (first) first.querySelector("div[onclick]").nextElementSibling.style.display = "block";
+});
+
+</script>
+</body>
+</html>

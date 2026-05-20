@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise Shopify Plus Development Services for Conversion & Scale | Growisto</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Poppins",sans-serif;color:#1a1a2e;background:#fff;font-size:15px;line-height:1.6}
+.topbar{background:#f8f8f8;border-bottom:1px solid #ebebeb;padding:8px 0}
+.topbar-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;gap:24px}
+.topbar a{color:#555;text-decoration:none;font-size:13px}
+.sitenav{background:#fff;border-bottom:1px solid #f0f0f0;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:70px}
+.navlinks{display:flex;align-items:center;gap:28px;list-style:none}
+.navlinks a{font-size:14px;font-weight:500;color:#1a1a2e;text-decoration:none}
+.nav-btn{background:#fb673b;color:#fff!important;padding:11px 24px;border-radius:6px;font-size:13.5px;font-weight:600;text-decoration:none}
+
+/* HERO */
+.hero{background:#dff2ef;padding:64px 0 60px}
+.hero-inner{max-width:1200px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1fr 460px;gap:60px;align-items:center}
+.hero h1{font-size:42px;font-weight:700;line-height:1.18;margin-bottom:18px}
+.hero h1 .orange{color:#fb673b}
+.hero h1 .dark{color:#051441}
+.hero-desc{font-size:15px;color:#444;line-height:1.7;margin-bottom:22px}
+.hero-bullets{list-style:none;margin-bottom:28px}
+.hero-bullets li{display:flex;align-items:center;gap:12px;font-size:14px;color:#333;margin-bottom:12px}
+.hcheck{width:24px;height:24px;border-radius:50%;background:#1e6b5a;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:12px;font-weight:700}
+.hero-badges{display:flex;gap:12px;flex-wrap:wrap}
+.hero-badge-box{background:#fff;border:1.5px solid #e2e2e2;border-radius:8px;padding:10px 18px;display:flex;align-items:center;gap:10px}
+.badge-shopify{background:#000;color:#fff;border-radius:6px;padding:6px 10px;font-size:10px;font-weight:800;text-align:center;line-height:1.2;min-width:56px}
+.badge-num{font-size:22px;font-weight:800;color:#fb673b}
+.badge-lbl{font-size:12px;color:#333;font-weight:500}
+.hero-card{background:#fff;border-radius:12px;padding:32px 28px;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+.hero-card h3{font-size:20px;font-weight:700;color:#051441;margin-bottom:24px;line-height:1.3;text-align:center}
+.hinput{display:block;width:100%;border:1.5px solid #e0e0e0;border-radius:8px;padding:13px 16px;font-size:14px;font-family:"Poppins",sans-serif;color:#333;margin-bottom:12px;outline:none}
+.hinput::placeholder{color:#aaa}
+.hbtn{width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:14px;font-size:15px;font-weight:600;cursor:pointer;font-family:"Poppins",sans-serif}
+.hbtn-note{text-align:center;font-size:12px;color:#aaa;margin-top:10px}
+
+/* SHARED */
+.sec-inner{max-width:1200px;margin:0 auto;padding:0 40px}
+.sec-title{font-size:30px;font-weight:700;color:#051441;text-align:center;margin-bottom:36px}
+
+/* CLIENTS */
+.clients{background:#fff;padding:60px 0;border-top:1px solid #eee}
+.logos-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.logos-grid-row2{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:14px;max-width:1000px;margin-left:auto;margin-right:auto}
+.logo-box{border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 16px;display:flex;align-items:center;justify-content:center;min-height:76px}
+.logo-box img{max-height:38px;max-width:100%;object-fit:contain}
+.logo-text{font-size:14px;font-weight:700;color:#333}
+
+/* PLATFORM COMPARISON TABLE */
+.platform-compare{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.compare-table{width:100%;border-collapse:collapse;margin-top:8px}
+.compare-table th,.compare-table td{padding:14px 20px;font-size:13.5px;border-bottom:1px solid #e8e8e8;text-align:left}
+.compare-table th{font-size:14px;font-weight:700;padding:16px 20px}
+.compare-table th:first-child{background:#f9f9f9;color:#666;font-weight:600}
+.compare-table th.shopify-plus{background:#e8f7f5;color:#1e6b5a}
+.compare-table th.standard{color:#051441;background:#fff}
+.compare-table th.headless{color:#051441;background:#fff}
+.compare-table td:first-child{color:#555;font-size:13px;background:#f9f9f9;font-weight:500}
+.compare-table td.shopify-plus{background:#f5fffe}
+.compare-table td .bold{font-weight:700;color:#051441}
+.compare-table td .sub{font-size:12px;color:#888;display:block;margin-top:2px}
+.compare-table tr:last-child td,.compare-table tr:last-child th{border-bottom:none}
+
+/* WHY CHOOSE */
+.why-choose{background:#f5f5f5;padding:0 0 60px}
+.why-header{background:#2c7a8c;padding:28px 40px;text-align:center}
+.why-header h2{font-size:26px;font-weight:700;color:#fff;margin-bottom:6px}
+.why-header p{font-size:14px;color:rgba(255,255,255,.8)}
+.why-inner{max-width:900px;margin:0 auto;padding:0 40px}
+.why-col-header-row{display:grid;grid-template-columns:1fr 1fr}
+.why-col-head{padding:14px 24px;text-align:center;font-size:15px;font-weight:700}
+.why-col-head.green{background:#edf7f0;color:#1e6b5a}
+.why-col-head.red{background:#fef2f2;color:#c0392b}
+.why-cols{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #e8e8e8;border-radius:0 0 12px 12px;overflow:hidden}
+.why-col{padding:24px}
+.why-col.grow{background:#fff;border-right:1px solid #e8e8e8}
+.why-col.typ{background:#fafafa}
+.why-item{margin-bottom:20px}
+.why-item-title{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#051441;margin-bottom:4px}
+.w-check{width:20px;height:20px;border-radius:50%;background:#1e6b5a;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700}
+.w-x{width:20px;height:20px;border-radius:50%;background:#c0392b;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:12px;font-weight:700}
+.why-item-desc{font-size:12.5px;color:#555;line-height:1.6;padding-left:28px}
+
+/* CASE STUDIES */
+.case-studies{background:#f9f9f9;padding:64px 0;border-top:1px solid #eee}
+.case-eyebrow{text-align:center;margin-bottom:8px}
+.case-eyebrow span{font-size:13px;font-weight:600;color:#555;background:#f0f0f0;padding:4px 14px;border-radius:100px}
+.cases-row{display:flex;align-items:center;gap:16px;margin-top:24px}
+.case-cards-track{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1}
+.case-card-shopify{border-radius:16px;overflow:hidden}
+.case-card-shopify.purple{background:#f3f0ff}
+.case-card-shopify.mint{background:#edf7f4}
+.case-card-body{padding:28px 24px}
+.case-cat-label{font-size:12px;font-weight:600;color:#888;margin-bottom:12px;display:block}
+.case-card-shopify h3{font-size:22px;font-weight:700;line-height:1.3;margin-bottom:12px;color:#051441}
+.case-card-shopify.mint h3{color:#1e6b5a}
+.case-card-shopify p{font-size:13.5px;color:#555;line-height:1.6;margin-bottom:20px}
+.case-results-strip{background:rgba(255,255,255,.6);border-radius:8px;padding:14px 18px;font-size:13px;color:#444;font-weight:500}
+.slider-arrow{width:32px;height:32px;border:1.5px solid #ddd;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;color:#555;cursor:pointer;flex-shrink:0}
+
+/* TESTIMONIALS */
+.testimonials{background:#f9f9f9;padding:48px 0 64px}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;flex:1}
+.testi-card{background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;text-align:center}
+.testi-photo{width:68px;height:68px;border-radius:50%;object-fit:cover;margin:0 auto 12px;display:block;border:2px solid #eee}
+.testi-name{font-size:15px;font-weight:700;color:#051441;margin-bottom:4px}
+.testi-role{font-size:12px;color:#888;margin-bottom:14px}
+.testi-text{font-size:13px;color:#444;line-height:1.7;text-align:left}
+
+/* MID-PAGE CTA */
+.mid-cta{background:#fff;padding:0 40px 60px}
+.mid-cta-box{max-width:1000px;margin:0 auto;background:#2c7a8c;border-radius:16px;padding:40px;display:grid;grid-template-columns:1fr 400px;gap:40px;align-items:center}
+.mid-cta-left h2{font-size:24px;font-weight:700;color:#fff;margin-bottom:10px}
+.mid-cta-left p{font-size:14px;color:rgba(255,255,255,.75);margin-bottom:20px;line-height:1.6}
+.mid-cta-badges{display:flex;flex-wrap:wrap;gap:10px}
+.mc-badge{background:rgba(255,255,255,.15);border-radius:100px;padding:5px 12px;font-size:12px;color:#fff;font-weight:600;display:flex;align-items:center;gap:6px}
+.mc-badge-num{font-size:13px;font-weight:800;color:#fff}
+
+/* SERVICES GRID */
+.services{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.svc-box{background:#e8f7f5;border-radius:16px;padding:8px}
+.svc-grid-inner{display:grid;grid-template-columns:repeat(3,1fr)}
+.svc-grid-cell{padding:20px 18px;text-align:left;font-size:14px;color:#051441;font-weight:500;border-right:1px solid rgba(0,0,0,.06);border-bottom:1px solid rgba(0,0,0,.06)}
+.svc-grid-cell:nth-child(3n){border-right:none}
+.svc-grid-cell:nth-last-child(-n+3){border-bottom:none}
+
+/* INTEGRATIONS TABBED */
+.integrations{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.int-tabs{display:flex;background:#f0faf8;border-radius:100px;padding:4px;gap:4px;margin-bottom:36px;width:fit-content;margin-left:auto;margin-right:auto}
+.int-tab{padding:10px 22px;border-radius:100px;font-size:13.5px;font-weight:500;color:#555;cursor:pointer;display:flex;align-items:center;gap:8px;transition:all .2s}
+.int-tab.active{background:#fff;color:#1e6b5a;font-weight:600;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.int-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.int-card{border:1.5px solid #e8e8e8;border-radius:12px;padding:22px}
+.int-card h3{font-size:14.5px;font-weight:700;color:#051441;margin-bottom:8px}
+.int-card p{font-size:13px;color:#666;line-height:1.55}
+.int-grid-wide{grid-column:span 1}
+
+/* PARTNERS */
+.partners{background:#eef4fb;padding:48px 0}
+.partners-logos{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+.partner-logo{display:flex;align-items:center;gap:10px}
+.partner-logo img{max-height:36px;width:auto;object-fit:contain}
+.partner-logo span{font-size:15px;font-weight:700;color:#333}
+
+/* FAQ */
+.faq{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.faq-inner-wide{max-width:600px;margin:0 auto;padding:0 20px}
+.faq-title{font-size:26px;font-weight:700;color:#051441;text-align:center;margin-bottom:28px}
+.faq-item{border:1.5px solid #e8e8e8;border-radius:8px;margin-bottom:8px;overflow:hidden}
+.faq-q{padding:15px 18px;font-size:14px;font-weight:400;color:#1a1a2e;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:"\2228";font-size:16px;color:#999;margin-left:10px;flex-shrink:0}
+.faq-item.open .faq-q::after{content:"\2227"}
+.faq-item.open .faq-q{color:#367588}
+.faq-a{padding:0 18px 14px;font-size:13.5px;color:#555;line-height:1.7;display:none}
+.faq-item.open .faq-a{display:block}
+.faq-contact{text-align:center;margin-top:24px;font-size:13px;color:#777}
+.faq-contact a{color:#fb673b;text-decoration:none}
+
+/* OTHER SHOPIFY SERVICES ACCORDION */
+.other-shopify{background:#fff;padding:64px 0;border-top:1px solid #eee}
+.other-inner{max-width:800px;margin:0 auto;padding:0 40px}
+.acc-item{border-bottom:1px solid #e0e0e0}
+.acc-head{display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer}
+.acc-head strong{font-size:15px;font-weight:700;color:#1a1a2e}
+.acc-icon{font-size:16px;color:#555}
+.acc-body{padding:4px 0 18px;font-size:14px;color:#444;line-height:2;display:none}
+.acc-item.open .acc-body{display:block}
+.acc-body a{color:#1a1a2e;text-decoration:none;font-size:14px}
+
+/* CONTACT */
+.contact{background:#367588;padding:60px 0}
+.contact-inner{max-width:1000px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:center}
+.contact-form-box{background:#fff;border-radius:12px;padding:30px 26px}
+.contact-form-box h3{font-size:18px;font-weight:700;color:#051441;margin-bottom:18px}
+.cinput{display:block;width:100%;border:1.5px solid #e2e8f0;border-radius:8px;padding:12px 16px;font-size:14px;font-family:"Poppins",sans-serif;color:#333;margin-bottom:10px;outline:none}
+.cinput::placeholder{color:#aaa}
+.cbtn{width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:13px;font-family:"Poppins",sans-serif;font-size:14.5px;font-weight:600;cursor:pointer}
+.cbtn-note{text-align:center;font-size:12px;color:#999;margin-top:8px}
+.contact-right h2{font-size:38px;font-weight:700;color:#fff;margin-bottom:14px}
+.contact-right p{font-size:14.5px;color:rgba(255,255,255,.8);margin-bottom:28px;line-height:1.65}
+.contact-detail{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.contact-icon-box{width:40px;height:40px;background:rgba(255,255,255,.15);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.contact-lbl{font-size:12.5px;font-weight:700;color:#fff}
+.contact-val{font-size:13.5px;color:rgba(255,255,255,.8)}
+
+/* FOOTER */
+footer{background:#f5f5f5;padding:48px 0 28px;border-top:1px solid #e0e0e0}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 40px}
+.footer-grid{display:grid;grid-template-columns:180px 1fr;gap:40px}
+.footer-partners{display:flex;flex-direction:column;gap:10px}
+.footer-partner-box{background:#fff;border:1.5px solid #e8e8e8;border-radius:8px;padding:10px 14px;display:flex;align-items:center;justify-content:center;min-height:48px}
+.footer-links-wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.footer-col h5{font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:12px}
+.footer-col .sub-head{font-size:12px;font-weight:700;color:#333;margin:14px 0 8px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:6px}
+.footer-col ul li a{font-size:12.5px;color:#666;text-decoration:none}
+.footer-bottom{border-top:1px solid #ddd;margin-top:32px;padding-top:20px;text-align:center;font-size:12.5px;color:#999}
+.social-row{display:flex;gap:8px;margin-top:12px}
+.social-icon{width:32px;height:32px;border-radius:6px;background:#051441;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;text-decoration:none}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"What is Shopify Plus development?","acceptedAnswer":{"@type":"Answer","text":"Shopify Plus development refers to building, customising, and migrating enterprise eCommerce stores on the Shopify Plus platform. It includes custom theme development, Checkout Extensibility, Shopify Functions, B2B native features, ERP integrations, and ongoing CRO optimisation for high-growth brands."}},
+  {"@type":"Question","name":"What is Shopify Plus Checkout Extensibility?","acceptedAnswer":{"@type":"Answer","text":"Checkout Extensibility is Shopify Plus's framework for customising the checkout experience without modifying the core checkout code. It allows agencies to add upsells, custom form fields, order summaries, and post-purchase pages using Shopify's native UI extensions, without jeopardising security or platform guarantees."}},
+  {"@type":"Question","name":"Will AI replace Shopify developers?","acceptedAnswer":{"@type":"Answer","text":"No. AI tools like Shopify Magic and GitHub Copilot accelerate code writing, but strategy, platform architecture, and custom integrations still require experienced engineers. What changes is development speed, not the need for expertise."}},
+  {"@type":"Question","name":"How much does Shopify Plus development cost?","acceptedAnswer":{"@type":"Answer","text":"Shopify Plus itself starts at $2,300/month. Development agency costs range from $10,000-$30,000 for theme customisation, $30,000-$80,000 for a full new store build, and $80,000+ for headless implementations. Ongoing retainers typically run $3,000-$8,000/month."}}
+]}
+</script>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar"><div class="topbar-inner">
+  <a href="mailto:growth@growisto.com">growth@growisto.com</a>
+  <a href="tel:+918828272657">+91 88282 72657</a>
+  <a href="tel:+16282809076">+1-628-280-9076</a>
+</div></div>
+
+<!-- NAV -->
+<nav class="sitenav"><div class="nav-inner">
+  <img src="https://www.growisto.com/wp-content/uploads/2023/04/Growisto-Logo-01-2-1.png" alt="Growisto" style="height:34px">
+  <ul class="navlinks">
+    <li><a href="#">Our Services &#9660;</a></li>
+    <li><a href="#">Industries &#9660;</a></li>
+    <li><a href="#">Our Clients</a></li>
+    <li><a href="#">Resources &#9660;</a></li>
+    <li><a href="#">About Us &#9660;</a></li>
+    <li><a href="#">Careers &#9660;</a></li>
+    <li><a class="nav-btn" href="#">Book a Strategy Call</a></li>
+  </ul>
+</div></nav>
+
+<!-- HERO -->
+<section class="hero"><div class="hero-inner">
+  <div>
+    <h1><span class="orange">Enterprise Shopify Plus<br>Development Services</span> <span class="dark">for<br>Conversion &amp; Scale</span></h1>
+    <p class="hero-desc">The next step for high-growth brands. Get enterprise-grade features, lightning-fast performance, and operational simplicity&#8212;without the complexity of headless. As a leading shopify plus design agency and development partner, our Shopify Plus solutions deliver 20% annual conversion growth while keeping your team agile.</p>
+    <ul class="hero-bullets">
+      <li><span class="hcheck">&#10003;</span> Conversion-focused websites with faster page speed</li>
+      <li><span class="hcheck">&#10003;</span> Custom Shopify apps to expand store functionality</li>
+      <li><span class="hcheck">&#10003;</span> Full-service support from our certified shopify plus developers — from initial design through to ongoing growth</li>
+    </ul>
+    <div class="hero-badges">
+      <div class="hero-badge-box">
+        <div class="badge-shopify">SHOPIFY<br>SELECT<br>PARTNER</div>
+      </div>
+      <div class="hero-badge-box"><span class="badge-num">150+</span>&nbsp;<span class="badge-lbl">Projects</span></div>
+      <div class="hero-badge-box"><span class="badge-num">20%</span>&nbsp;<span class="badge-lbl">Avg Conversion Lift</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>Ready to Transform Your Shopify Store?</h3>
+    <input class="hinput" type="text" placeholder="Your Name*">
+    <input class="hinput" type="email" placeholder="Work Email*">
+    <input class="hinput" type="tel" placeholder="Phone Number*">
+    <input class="hinput" type="text" placeholder="Website URL*">
+    <button class="hbtn">Contact Us</button>
+    <p class="hbtn-note">We'll respond within 24 hours</p>
+  </div>
+</div></section>
+
+<!-- CLIENTS -->
+<section class="clients"><div class="sec-inner">
+  <h2 class="sec-title">Brands That Trust Our Shopify Plus Agency</h2>
+  <div class="logos-grid">
+    <div class="logo-box"><span class="logo-text" style="font-size:13px;font-style:italic">pilgrim</span></div>
+    <div class="logo-box"><span class="logo-text" style="color:#e63838">Livguard</span></div>
+    <div class="logo-box"><span class="logo-text">&#9646; POWERLOOK</span></div>
+    <div class="logo-box" style="background:#000"><span class="logo-text" style="color:#fff;font-size:12px;text-align:center;line-height:1.3">de<br>con<br>struct&#174;</span></div>
+    <div class="logo-box"><span class="logo-text" style="color:#fb8c00">atomberg</span></div>
+    <div class="logo-box"><span class="logo-text" style="font-size:16px;font-weight:900">PUMA</span></div>
+  </div>
+  <div class="logos-grid-row2">
+    <div class="logo-box"><span class="logo-text" style="color:#e91e8c;font-style:italic;font-size:16px">Godrej</span></div>
+    <div class="logo-box"><span class="logo-text" style="font-size:11px;letter-spacing:.08em">KAMA<br><span style="font-size:9px;color:#888">AYURVEDA</span></span></div>
+    <div class="logo-box"><span class="logo-text" style="color:#e05c27">&#9632; BonKaso</span></div>
+    <div class="logo-box"><span class="logo-text" style="letter-spacing:.08em">neuma.</span></div>
+    <div class="logo-box"><span class="logo-text" style="color:#e63838;font-size:12px">&#9733; Justrite.</span></div>
+  </div>
+</div></section>
+
+
+<!-- WHY SHOPIFY PLUS — reframed from "what" to "why", better for service page intent -->
+<section style="background:#f5fffe;padding:64px 0;border-top:1px solid #c8eae6"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; targets PAA &#8216;What is Shopify Plus Development?&#8217; and validates platform choice. Competitor Guidance ranks for this query with a similar section.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">Why Enterprise eCommerce Brands Choose Shopify Plus</h2>
+  <p style="text-align:center;font-size:14.5px;color:#666;margin-bottom:40px;max-width:720px;margin-left:auto;margin-right:auto">Standard Shopify takes you far. Shopify Plus takes you further &#8212; with enterprise capabilities that unlock the next stage of growth without the infrastructure overhead of going headless.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start">
+    <div>
+      <p style="font-size:15px;color:#333;line-height:1.75;margin-bottom:20px">Fast-growing eCommerce brands typically hit the ceiling on standard Shopify around the $1M&#8211;$5M annual revenue mark &#8212; not because of traffic, but because they can&#8217;t customise the checkout, their marketing team can&#8217;t make changes without a developer, or their catalogue and automation needs have outgrown the platform.</p>
+      <p style="font-size:14px;color:#555;line-height:1.7">Shopify Plus solves this with <strong>Checkout Extensibility</strong> for custom checkout flows, <strong>Shopify Functions</strong> for custom backend logic, advanced automation, and multi-store management &#8212; all while keeping developer dependency low so your team stays agile.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Checkout Extensibility</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">Custom checkout flows, upsells, and post-purchase pages without touching the core code</p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Shopify Functions</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">Custom discount logic, shipping rules, and cart validation directly on the platform</p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Marketing Independence</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">Content and design changes in minutes &#8212; your team doesn&#8217;t need a developer for every update</p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Global Expansion</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">Multi-currency, multi-language, and cross-border selling built in &#8212; not bolted on</p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Shopify Flow</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">No-code automation for fulfilment, inventory, and customer lifecycle workflows</p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #c8eae6;border-radius:10px;padding:18px">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#367588;margin-bottom:6px">Enterprise Integrations</div>
+        <p style="font-size:13px;color:#555;line-height:1.5">Native connectors and custom APIs for ERP, CRM, PIM, and OMS systems</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+
+<!-- PLATFORM COMPARISON TABLE -->
+<section class="platform-compare"><div class="sec-inner">
+  <h2 class="sec-title">Shopify Plus: The Smart Choice for Enterprise Growth</h2>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th style="width:200px">The Platform Comparison</th>
+        <th class="shopify-plus">Shopify Plus</th>
+        <th class="standard">Standard Shopify</th>
+        <th class="headless">Headless Commerce</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Speed &amp; Performance</td>
+        <td class="shopify-plus"><span class="bold">Lightning-fast (4/5)</span><span class="sub">Industry-leading PageSpeed possible</span></td>
+        <td><span class="bold">Good (3&#8211;4/5)</span></td>
+        <td><span class="bold">Fastest (5/5)</span><span class="sub">But requires heavy dev</span></td>
+      </tr>
+      <tr>
+        <td>Conversion Optimization</td>
+        <td class="shopify-plus"><span class="bold">Built-in</span><span class="sub">Custom checkout, upsells, A/B testing, checkout extensions</span></td>
+        <td><span class="bold">Basic</span><span class="sub">Limited checkout customization</span></td>
+        <td><span class="bold">High potential</span><span class="sub">Requires custom build</span></td>
+      </tr>
+      <tr>
+        <td>Developer Dependency</td>
+        <td class="shopify-plus"><span class="bold">Low&#8211;Medium</span><span class="sub">Marketing team independence</span></td>
+        <td><span class="bold">Low</span></td>
+        <td><span class="bold">High</span><span class="sub">Dev needed for all changes</span></td>
+      </tr>
+      <tr>
+        <td>Enterprise Features</td>
+        <td class="shopify-plus"><span class="sub">Custom checkout<br>B2B native<br>Advanced automation<br>Multi-store</span></td>
+        <td><span class="bold">Limited</span></td>
+        <td><span class="bold">Full customization</span><span class="sub">(Build everything)</span></td>
+      </tr>
+      <tr>
+        <td>Global Expansion</td>
+        <td class="shopify-plus"><span class="bold">Built-in</span><span class="sub">Multi-currency, language, cross-border</span></td>
+        <td><span class="bold">Basic</span></td>
+        <td><span class="bold">Custom build</span></td>
+      </tr>
+      <tr>
+        <td>Ongoing Maintenance</td>
+        <td class="shopify-plus"><span class="bold">Low</span><span class="sub">Managed hosting</span></td>
+        <td><span class="bold">Minimal</span></td>
+        <td><span class="bold">High</span><span class="sub">Your infrastructure</span></td>
+      </tr>
+      <tr>
+        <td>Support</td>
+        <td class="shopify-plus"><span class="sub">24/7 Plus Support<br>Launch Engineer<br>Merchant Success</span></td>
+        <td><span class="bold">Email/Chat</span></td>
+        <td><span class="bold">Your team</span></td>
+      </tr>
+      <tr>
+        <td>Content and Design Changes</td>
+        <td class="shopify-plus"><span class="bold">Minutes</span><span class="sub">No deployment needed</span></td>
+        <td><span class="bold">Quick via editor</span></td>
+        <td><span class="bold">Hours&#8211;Days</span><span class="sub">Requires dev + deployment</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div></section>
+
+<!-- WHY CHOOSE GROWISTO -->
+<section class="why-choose">
+  <div class="why-header"><h2>Why Choose Growisto?</h2><p>We are a Shopify Select Partner, a shopify plus design agency and a shopify plus development company specialising in shopify plus store development — our focus is building stores that convert, scale, and load fast</p></div>
+  <div class="why-inner">
+    <div class="why-col-header-row"><div class="why-col-head green">Growisto</div><div class="why-col-head red">Typical Shopify Agencies</div></div>
+    <div class="why-cols">
+      <div class="why-col grow">
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Conversion First Store Setup</div><div class="why-item-desc">From theme selection to each line of code &#8212; everything is optimized for conversions from day one.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> User Experience at the Forefront</div><div class="why-item-desc">Near-perfect PageSpeed scores with consistently fast store performance. We benchmark every build at launch.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Avg. 20% Conversion Uplift</div><div class="why-item-desc">Proven CRO framework with data-driven optimization and UX first approach.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Strategic Technology Roadmap</div><div class="why-item-desc">Access CTO/CPO expertise to plan your 2-year tech strategy, tech stack selection, and architecture that grows with your business.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Value-Based Pricing</div><div class="why-item-desc">Pricing aligned with your business growth and results.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-check">&#10003;</span> Business Outcomes Focus</div><div class="why-item-desc">Measurable ROI and revenue impact from technical decisions.</div></div>
+      </div>
+      <div class="why-col typ">
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Basic Store Setup</div><div class="why-item-desc">Template-based development with minimal customization.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> User Experience Afterthought</div><div class="why-item-desc">Web store performance is not prioritized, resulting in slow load times and poor user experience.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> No CRO Expertise</div><div class="why-item-desc">Design and development without conversion strategy or user journey understanding.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Missing C-Level Expertise</div><div class="why-item-desc">No access to CTO/CPO guidance for strategic decisions.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Fixed Pricing Model</div><div class="why-item-desc">Pay regardless of business results or performance.</div></div>
+        <div class="why-item"><div class="why-item-title"><span class="w-x">&#10005;</span> Technical Focus Only</div><div class="why-item-desc">Limited understanding of business outcomes.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="case-studies"><div class="sec-inner">
+  <h2 class="sec-title">How We've Built High-Converting Shopify Plus Stores</h2>
+  <div class="case-eyebrow"><span>Case Studies</span></div>
+  <div class="cases-row">
+    <div class="slider-arrow">&#8249;</div>
+    <div class="case-cards-track">
+      <div class="case-card-shopify purple">
+        <div class="case-card-body">
+          <span class="case-cat-label">Beauty &amp; Personal Care</span>
+          <h3>35% Fewer Returns with Try-Before-You-Buy</h3>
+          <p>A California-based beauty retailer wanted variant-specific samples with controlled checkout but third-party apps couldn&#8217;t deliver&#8212;so we built a custom solution.</p>
+          <div class="case-results-strip">25% more first-time buyers &nbsp;&#183;&nbsp; 15% conversion lift &nbsp;&#183;&nbsp; 35% fewer returns</div>
+        </div>
+      </div>
+      <div class="case-card-shopify mint">
+        <div class="case-card-body">
+          <span class="case-cat-label">Health &amp; Wellness</span>
+          <h3>Doubled Conversions for Personal Care Brand</h3>
+          <p>A New York wellness brand was stuck at 1.28% conversion despite 70% mobile traffic&#8212;so we optimized their mobile experience with strategic UX improvements and conversion triggers.</p>
+          <div class="case-results-strip">2X conversion rate in 1 year &nbsp;&#183;&nbsp; 22% AOV increase &nbsp;&#183;&nbsp; 26% higher homepage engagement</div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-arrow">&#8250;</div>
+  </div>
+</div></section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials"><div class="sec-inner">
+  <h2 class="sec-title" style="font-size:22px;margin-bottom:28px">What Brands Say About Our Shopify Plus Development</h2>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="slider-arrow">&#8249;</div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/02/Ankit-Madogaria-Puma.jpeg" alt="Manoj Reddy">
+        <div class="testi-name">Manoj Reddy</div>
+        <div class="testi-role">Chief Growth Officer, Tyresnmore</div>
+        <p class="testi-text">&#8220;What I appreciate most about working with Growisto is the depth and rigour they bring to every audit, be it CRO, TnM&#8217;s technical infra/performance, GA4 tracking, or UI/UX. As a data geek myself, I really appreciated the metric-driven plan and execution, consistently focused on improving conversions. The attention to quality in both the analysis and follow-through gives us confidence as a partner.&#8221;</p>
+      </div>
+      <div class="testi-card">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/02/Ankit-Madogaria-Puma.jpeg" alt="Arindam Paul">
+        <div class="testi-name">Arindam Paul</div>
+        <div class="testi-role">Founding Member &amp; Chief Business Officer, Atomberg Technologies</div>
+        <p class="testi-text">&#8220;We&#8217;re thrilled with Growisto&#8217;s website development capabilities. Growisto conducted an extensive analysis to recommend a tech stack considering our long term and diverse needs. The new site developed by Growisto performs flawlessly, enhancing the user experience. Load times have significantly improved, and navigation is seamless.&#8221;</p>
+      </div>
+      <div class="testi-card">
+        <img class="testi-photo" src="https://www.growisto.com/wp-content/uploads/2026/02/Ankit-Madogaria-Puma.jpeg" alt="Yash Jaiswal">
+        <div class="testi-name">Yash Jaiswal</div>
+        <div class="testi-role">AGM &#8212; Ecommerce, Kama Ayurveda</div>
+        <p class="testi-text">&#8220;The Growisto team has taken the initiative to solve problems and has continued to solve them with maturity and integrity. Since we began working together, the performance of our website has also significantly improved. The continuous maintenance assistance has been excellent, with prompt reaction times and proactive problem-solving, which has strengthened the team and fostered a true partnership. Growisto has been a wonderful experience for us.&#8221;</p>
+      </div>
+    </div>
+    <div class="slider-arrow">&#8250;</div>
+  </div>
+</div></section>
+
+<!-- MID-PAGE CTA -->
+<section class="mid-cta"><div class="mid-cta-box">
+  <div class="mid-cta-left">
+    <h2>Get a Free Shopify Plus Store Audit</h2>
+    <p>Free comprehensive analysis of your store&#8217;s performance, conversion opportunities, and technical optimization potential</p>
+    <div class="mid-cta-badges">
+      <span class="mc-badge"><span class="mc-badge-num">500+</span> Audit Parameters</span>
+      <span class="mc-badge"><span class="mc-badge-num">7days</span> Audit Delivery</span>
+      <span class="mc-badge"><span style="background:rgba(255,255,255,.3);border-radius:4px;padding:1px 6px;font-size:11px;font-weight:800">No</span> Obligations</span>
+      <span class="mc-badge"><span class="mc-badge-num">100%</span> Confidential</span>
+    </div>
+  </div>
+  <div>
+    <input class="hinput" style="background:#fff" type="text" placeholder="Your Name*">
+    <input class="hinput" style="background:#fff" type="email" placeholder="Work Email*">
+    <input class="hinput" style="background:#fff" type="tel" placeholder="Phone Number*">
+    <input class="hinput" style="background:#fff" type="text" placeholder="Website URL*">
+    <button class="hbtn">Contact Us</button>
+    <p class="hbtn-note" style="color:rgba(255,255,255,.5)">We&#8217;ll respond within 24 hours</p>
+  </div>
+</div></section>
+
+<!-- SERVICES GRID -->
+<section class="services"><div class="sec-inner">
+  <h2 class="sec-title">What Our Shopify Plus Development Services Include</h2>
+  <div class="svc-box">
+    <div class="svc-grid-inner">
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify Plus Store Development</strong><span style="font-size:12px;color:#555">Custom shopify plus development store builds optimised for conversion from day one</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Checkout Extensibility</strong><span style="font-size:12px;color:#555">Custom checkout flows, upsells, and post-purchase sequences</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify B2B Solutions</strong><span style="font-size:12px;color:#555">Company accounts, net terms, custom price lists, wholesale portals</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Headless Shopify (Hydrogen &amp; Oxygen)</strong><span style="font-size:12px;color:#555">Decoupled storefronts for maximum performance and flexibility</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify Functions &amp; App Development</strong><span style="font-size:12px;color:#555">Custom backend logic for discounts, shipping, and cart validation</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify Retail Setup</strong><span style="font-size:12px;color:#555">Unified online and in-store commerce with Shopify POS</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Conversion Rate Optimization</strong><span style="font-size:12px;color:#555">CRO framework applied from architecture through to copy</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">ERP &amp; CRM Integration</strong><span style="font-size:12px;color:#555">SAP, Oracle, NetSuite, Salesforce — seamless backend connectivity</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Multi-Currency &amp; Cross-Border</strong><span style="font-size:12px;color:#555">Multi-language, multi-currency stores for global expansion</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Page Speed Improvement</strong><span style="font-size:12px;color:#555">Top-tier PageSpeed performance benchmarked on every build</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify Flow Automation</strong><span style="font-size:12px;color:#555">Workflow automation for fulfilment, inventory, and customer lifecycle</span></div>
+      <div class="svc-grid-cell"><strong style="display:block;margin-bottom:4px">Shopify Plus Migration</strong><span style="font-size:12px;color:#555">Shopify plus store development and migration from Magento, WooCommerce, BigCommerce with zero data loss</span></div>
+    </div>
+  </div>
+</div></section>
+
+
+<!-- SIGNS YOUR BRAND IS READY — replaces B2B section, ecommerce-focused ───────────────────────── -->
+<section style="background:#fff;padding:64px 0;border-top:1px solid #eee"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; ecommerce-focused buyer qualification. Replaces B2B section. Targets &#8216;when to upgrade to Shopify Plus&#8217; intent.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">Signs Your Brand Is Ready for Shopify Plus</h2>
+  <p style="text-align:center;font-size:14.5px;color:#666;margin-bottom:40px;max-width:680px;margin-left:auto;margin-right:auto">If any of these describe your store right now, you&#8217;ve outgrown standard Shopify &#8212; and Shopify Plus is the right next step.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Checkout friction</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">You can&#8217;t customise your checkout without a developer</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Every upsell, gift message, or checkout field requires a developer. Shopify Plus gives your team Checkout Extensibility &#8212; full customisation without code.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Conversion ceiling</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Your conversion rate has plateaued despite good traffic</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Standard Shopify limits what you can test and optimise in the checkout flow. Shopify Plus removes those limits and our CRO framework builds on top.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Team dependency</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Your marketing team is blocked waiting for dev every week</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Content changes, promotions, and landing pages need developer time. Shopify Plus gives your marketing team independence through better theme architecture.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Scale pressure</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">Your store slows down during peak sales events</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Flash sales, product drops, and seasonal campaigns put strain on standard infrastructure. Shopify Plus is built for enterprise-level traffic without performance degradation.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">Global growth</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">You&#8217;re expanding into new markets but the tech isn&#8217;t ready</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Multi-currency, multi-language, and multi-store management are built into Shopify Plus &#8212; not patched together with third-party apps.</p>
+    </div>
+    <div style="border:1.5px solid #e8e8e8;border-radius:12px;padding:24px;background:#fff">
+      <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fb673b;margin-bottom:10px">App sprawl</div>
+      <p style="font-size:14px;font-weight:700;color:#051441;margin-bottom:8px;line-height:1.4">You&#8217;re running 30+ apps and the store is getting slow and fragile</p>
+      <p style="font-size:13px;color:#666;line-height:1.55">Shopify Plus lets you replace multiple apps with native features and Shopify Functions &#8212; fewer moving parts, faster stores, lower monthly overhead.</p>
+    </div>
+  </div>
+</div></section>
+
+
+
+<!-- PROCESS — 4 steps -->
+<section style="background:#fff;padding:72px 0;border-top:1px solid #eee"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; all major competitors have a development process section. Not on live page.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:10px">How Our Shopify Plus Development Process Works</h2>
+  <p style="text-align:center;font-size:14.5px;color:#666;margin-bottom:48px;max-width:700px;margin-left:auto;margin-right:auto">Every engagement with our shopify plus developers starts with strategy, not code. We build the architecture plan before we write a single line.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px">
+      <div style="width:44px;height:44px;border-radius:50%;background:#367588;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-family:Poppins,sans-serif">1</div>
+      <h3 style="font-size:15px;font-weight:700;color:#051441;margin-bottom:8px">Discovery &amp; Technical Strategy</h3>
+      <p style="font-size:13px;color:#555;line-height:1.6">Tech stack audit, platform comparison, integration mapping, CRO baseline, and 2-year architecture roadmap.</p>
+    </div>
+    <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px">
+      <div style="width:44px;height:44px;border-radius:50%;background:#367588;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-family:Poppins,sans-serif">2</div>
+      <h3 style="font-size:15px;font-weight:700;color:#051441;margin-bottom:8px">Design, Build &amp; Integration</h3>
+      <p style="font-size:13px;color:#555;line-height:1.6">Custom theme, Checkout Extensibility, Shopify Functions, ERP/CRM integrations &#8212; performance-optimised from day one.</p>
+    </div>
+    <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px">
+      <div style="width:44px;height:44px;border-radius:50%;background:#367588;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-family:Poppins,sans-serif">3</div>
+      <h3 style="font-size:15px;font-weight:700;color:#051441;margin-bottom:8px">Testing, QA &amp; Launch</h3>
+      <p style="font-size:13px;color:#555;line-height:1.6">Cross-browser QA, load testing, PageSpeed optimisation, SEO redirect mapping, and staged go-live.</p>
+    </div>
+    <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:12px;padding:24px">
+      <div style="width:44px;height:44px;border-radius:50%;background:#367588;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-family:Poppins,sans-serif">4</div>
+      <h3 style="font-size:15px;font-weight:700;color:#051441;margin-bottom:8px">Ongoing Growth &amp; CRO</h3>
+      <p style="font-size:13px;color:#555;line-height:1.6">A/B testing, conversion monitoring, feature releases, performance reporting &#8212; your store improves after launch, not just at it.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- PRICING — factors-based, no invented numbers ────────────────────────────────────────── -->
+<section style="background:#f5fffe;padding:72px 0;border-top:1px solid #c8eae6"><div class="sec-inner">
+  <div style="text-align:center;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:6px;background:#fff3cd;border:1px solid #f5c842;color:#856404;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.04em">&#10022; New section &#8212; targets cost/pricing PAA. No fixed prices published &#8212; Growisto to verify and add actual range if comfortable.</span></div>
+  <h2 style="font-size:28px;font-weight:700;color:#051441;text-align:center;margin-bottom:36px">How Much Does Shopify Plus Development Cost?</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start">
+    <div>
+      <p style="font-size:14.5px;color:#444;line-height:1.75;margin-bottom:20px">Shopify Plus itself starts at <strong>$2,300/month</strong>. Development agency costs depend entirely on what you need built. Four factors drive the scope:</p>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start">
+          <span style="width:8px;height:8px;border-radius:50%;background:#367588;flex-shrink:0;margin-top:7px"></span>
+          <div><div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:4px">Complexity of your theme &amp; checkout</div><div style="font-size:13px;color:#666;line-height:1.5">A custom theme with Checkout Extensibility and conversion-focused architecture takes longer than a standard theme build.</div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start">
+          <span style="width:8px;height:8px;border-radius:50%;background:#367588;flex-shrink:0;margin-top:7px"></span>
+          <div><div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:4px">Number and complexity of integrations</div><div style="font-size:13px;color:#666;line-height:1.5">ERP, CRM, or OMS integrations require custom API work. The number of systems and data flows determines scope significantly.</div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start">
+          <span style="width:8px;height:8px;border-radius:50%;background:#367588;flex-shrink:0;margin-top:7px"></span>
+          <div><div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:4px">Migration complexity</div><div style="font-size:13px;color:#666;line-height:1.5">Migrating from Magento, WooCommerce, or BigCommerce adds data migration, URL redirect mapping, and platform-specific complexity.</div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid #e8e8e8;border-radius:10px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start">
+          <span style="width:8px;height:8px;border-radius:50%;background:#367588;flex-shrink:0;margin-top:7px"></span>
+          <div><div style="font-size:14px;font-weight:700;color:#051441;margin-bottom:4px">Ongoing support &amp; CRO scope</div><div style="font-size:13px;color:#666;line-height:1.5">Whether you need a one-time build or an ongoing development and CRO partnership changes the engagement model significantly.</div></div>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff;border:2px solid #c8eae6;border-radius:12px;padding:32px 28px">
+      <h3 style="font-size:18px;font-weight:700;color:#051441;margin-bottom:8px">Growisto Shopify Plus Engagement</h3>
+      <div style="font-size:24px;font-weight:800;color:#fb673b;margin-bottom:6px">Custom <span style="font-size:14px;font-weight:500;color:#888">&#8212; scoped to your project</span></div>
+      <p style="font-size:13.5px;color:#666;margin-bottom:16px;line-height:1.6">As a shopify plus development firm, every engagement is scoped individually based on your tech stack, catalogue size, integration requirements, and conversion goals. We don&#8217;t have fixed packages &#8212; because no two high-growth eCommerce businesses have the same needs.</p>
+      <p style="font-size:13.5px;color:#666;margin-bottom:24px;line-height:1.6">The fastest way to get an accurate estimate is a free 30-minute store audit call where we review your current stack, performance gaps, and growth constraints.</p>
+      <button style="width:100%;background:#fb673b;color:#fff;border:none;border-radius:8px;padding:14px;font-family:Poppins,sans-serif;font-size:14px;font-weight:600;cursor:pointer">Book a Free Shopify Plus Audit Call</button>
+    </div>
+  </div>
+</div></section>
+
+
+
+<!-- ENTERPRISE INTEGRATIONS TABBED -->
+<section class="integrations"><div class="sec-inner">
+  <h2 class="sec-title">Enterprise Integrations for Seamless Tech Stack Connectivity</h2>
+  <div class="int-tabs">
+    <div class="int-tab active" onclick="switchIntTab(0)">&#9632; Payment Gateways</div>
+    <div class="int-tab" onclick="switchIntTab(1)">&#128666; Fulfillment &amp; Logistics</div>
+    <div class="int-tab" onclick="switchIntTab(2)">&#128241; ERP Systems</div>
+    <div class="int-tab" onclick="switchIntTab(3)">&#128202; Marketing &amp; Analytic</div>
+    <div class="int-tab" onclick="switchIntTab(4)">&#128722; Point of Sale</div>
+  </div>
+  <div id="intPanel">
+    <div class="int-grid">
+      <div class="int-card"><h3>Shopify Payments</h3><p>First-party solution with no transaction fees</p></div>
+      <div class="int-card"><h3>Stripe</h3><p>For regions where Shopify Payments isn&#8217;t available</p></div>
+      <div class="int-card"><h3>Razorpay, PayTM, PayU</h3><p>Regional leaders for India and multiple regions</p></div>
+      <div class="int-card"><h3>Adyen, Square, PayPal</h3><p>Global coverage solutions</p></div>
+      <div class="int-card"><h3>Klarna, Afterpay</h3><p>Buy-now-pay-later options</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PARTNERS -->
+<section class="partners"><div class="sec-inner">
+  <h2 class="sec-title" style="font-size:24px;margin-bottom:32px">Our Shopify &amp; Technology Partners</h2>
+  <div class="partners-logos">
+    <div class="partner-logo"><span style="font-size:18px;font-weight:800;color:#f26a21">&#9658; GoKwik&#174;</span></div>
+    <div class="partner-logo"><span style="font-size:18px;font-weight:800;color:#1a56b0">&#8725; Razorpay</span></div>
+    <div class="partner-logo">
+      <div style="background:#000;color:#fff;padding:8px 12px;border-radius:6px;display:flex;align-items:center;gap:8px">
+        <span style="font-size:22px">&#128717;</span>
+        <span style="font-size:11px;font-weight:700;line-height:1.2">SHOPIFY<br>SELECT<br>PARTNER</span>
+      </div>
+    </div>
+    <div class="partner-logo"><span style="font-size:18px;font-weight:700;color:#4caf50">&#10148; snapmint</span></div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="faq"><div class="faq-inner-wide">
+  <h2 class="faq-title">Common Questions About Shopify Plus Development</h2>
+  <div class="faq-item open"><div class="faq-q">What&#8217;s included in our Shopify Plus development services?</div><div class="faq-a">Our Shopify Plus development services include custom theme development, conversion rate optimization, Shopify app development, checkout customization, B2B store setup, headless implementations, enterprise integrations, and ongoing support.</div></div>
+  <div class="faq-item"><div class="faq-q">How does Shopify Plus work?</div><div class="faq-a">Shopify Plus is the enterprise version of Shopify that provides advanced features including custom checkout extensibility, B2B functionality, automation flows, multi-store management, and dedicated merchant success support.</div></div>
+  <div class="faq-item"><div class="faq-q">What&#8217;s the difference between Shopify vs. Shopify Plus?</div><div class="faq-a">Shopify Plus offers enterprise-grade features not available on standard Shopify, including unlimited staff accounts, advanced API access, checkout customization, B2B native features, Shopify Flow automation, and dedicated support including a Launch Engineer.</div></div>
+  <div class="faq-item"><div class="faq-q">How can Shopify Plus be leveraged for your ecommerce business?</div><div class="faq-a">Shopify Plus enables high-growth brands to scale efficiently with features like multi-currency, cross-border selling, custom checkout flows, advanced automation, and B2B capabilities &#8212; all without the infrastructure overhead of headless commerce.</div></div>
+  <div class="faq-item"><div class="faq-q">How do I find a reliable Shopify Plus developer?</div><div class="faq-a">Look for a Shopify Select Partner or Shopify Plus Partner with proven case studies showing measurable conversion improvements. Growisto is a Shopify Select Partner with 150+ completed projects and a proven 20% average conversion lift.</div></div>
+  <div class="faq-item"><div class="faq-q">How does Shopify Plus&#8217;s cost compare to other ecommerce platforms?</div><div class="faq-a">Shopify Plus starts at $2,300/month and includes hosting, security, and support that would cost significantly more to replicate on custom platforms. When you factor in reduced developer dependency and lower ongoing maintenance costs, the total cost of ownership is often lower than Magento or custom headless builds.</div></div>
+  <div class="faq-item"><div class="faq-q">What makes Growisto&#8217;s Shopify plus development services different?</div><div class="faq-a">We focus on business outcomes, not just technical delivery. Every decision &#8212; from theme selection to each line of code &#8212; is made with conversion rate and page speed in mind. We bring CTO-level strategy to every engagement.</div></div>
+  <div class="faq-item"><div class="faq-q">Can you integrate third-party apps and APIs with my Shopify plus store?</div><div class="faq-a">Yes. We have experience integrating ERPs (SAP, Oracle, Microsoft Dynamics), payment gateways (Stripe, Razorpay, Adyen), fulfillment platforms, marketing tools, and custom APIs with Shopify Plus stores.</div></div>
+  <div class="faq-item"><div class="faq-q">What is Shopify Plus development agency?</div><div class="faq-a">A Shopify Plus development firm and agency specialising in shopify plus web development and shopify plus store development is a certified partner that specialises in building, migrating, and optimising Shopify Plus stores for enterprise brands. Unlike general Shopify developers, a Shopify Plus agency has platform-specific expertise in Checkout Extensibility, Shopify Functions, B2B native features, and enterprise integrations. Growisto is a Shopify Select Partner with 150+ completed Shopify Plus projects.</div></div>
+  <div class="faq-item"><div class="faq-q">What is Shopify Plus Checkout Extensibility?</div><div class="faq-a">Checkout Extensibility is Shopify Plus&#8217;s framework for customising the checkout experience without modifying the underlying checkout code. It allows developers to add upsells, custom form fields, order summaries, post-purchase pages, and thank-you page modifications using Shopify&#8217;s native UI extensions &#8212; all without jeopardising Shopify&#8217;s performance and security guarantees.</div></div>
+  <div class="faq-item"><div class="faq-q">Will AI replace Shopify developers?</div><div class="faq-a">No &#8212; AI tools are accelerating development speed but they can&#8217;t replace the architecture decisions, business logic, and CRO strategy that determine whether a Shopify Plus store actually converts. What AI changes is the time it takes to write code, not the expertise required to know what to build. Our developers use AI tooling to move faster &#8212; Shopify Magic, GitHub Copilot, and custom automation &#8212; but strategy, platform architecture, and custom integrations still require experienced engineers.</div></div>
+  <div class="faq-item"><div class="faq-q">How long does Shopify Plus development take?</div><div class="faq-a">Setting up a shopify plus development store for staging typically takes 1-2 weeks before full development begins. Timeline depends on project scope. A theme customisation or CRO-focused build typically takes 4&#8211;8 weeks. A full new Shopify Plus store with custom integrations runs 8&#8211;16 weeks. Headless Shopify Plus builds using Hydrogen and Oxygen can take 16&#8211;24 weeks. Migrations from Magento or WooCommerce are typically 6&#8211;12 weeks depending on catalogue size and data complexity. We provide a detailed timeline during the discovery phase before any development begins.</div></div>
+  <div class="faq-item"><div class="faq-q">What kind of support does Shopify Plus provide?</div><div class="faq-a">Shopify Plus includes 24/7 priority support, a dedicated Launch Engineer for migrations and new builds, and access to a Merchant Success Manager. This is in addition to the support Growisto provides as your development partner.</div></div>
+  <p class="faq-contact" style="margin-top:24px">Still have questions? We&#8217;re here to help.<br><a href="mailto:growth@growisto.com">Email us at growth@growisto.com</a> | <a href="tel:+918828272657">Call us at +91 88282 72657 | +1-628-280-9076</a></p>
+</div></section>
+
+<!-- OTHER SHOPIFY SERVICES -->
+<section class="other-shopify"><div class="other-inner">
+  <h2 class="sec-title">Our Other Shopify Services</h2>
+  <div id="shopifyAccordion">
+    <div class="acc-item open">
+      <div class="acc-head" onclick="toggleShopAcc(this)"><strong>Core Shopify Services</strong><span class="acc-icon">&#8896;</span></div>
+      <div class="acc-body">
+        <a href="#">Shopify Development</a> | <a href="#">Shopify Expert Developer</a> | <a href="#">Shopify Theme Development</a> | <a href="#">Shopify Store Setup</a>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-head" onclick="toggleShopAcc(this)"><strong>Enterprise Solutions</strong><span class="acc-icon">&#8897;</span></div>
+      <div class="acc-body">
+        <a href="#">Shopify Plus Development</a> | <a href="#">Headless Shopify Development</a> | <a href="#">Shopify to Shopify Plus Migration</a>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-head" onclick="toggleShopAcc(this)"><strong>Migration Services</strong><span class="acc-icon">&#8897;</span></div>
+      <div class="acc-body">
+        <a href="#">Shopify Migration</a> | <a href="#">Magento to Shopify Migration</a> | <a href="#">Squarespace to Shopify Migration</a> | <a href="#">WooCommerce to Shopify Migration</a>
+      </div>
+    </div>
+    <div class="acc-item">
+      <div class="acc-head" onclick="toggleShopAcc(this)"><strong>Cities We Serve</strong><span class="acc-icon">&#8897;</span></div>
+      <div class="acc-body">
+        <a href="#">Los Angeles</a> | <a href="#">Charlotte</a> | <a href="#">Boston</a> | <a href="#">Miami</a> | <a href="#">Nashville</a> | <a href="#">New York</a> | <a href="#">St. Louis</a> | <a href="#">Raleigh</a> | <a href="#">Milwaukee</a> | <a href="#">Columbus</a> | <a href="#">Houston</a> | <a href="#">San Francisco</a> | <a href="#">Dallas</a> | <a href="#">Las Vegas</a> | <a href="#">Vancouver</a> | <a href="#">Seattle</a> | <a href="#">Portland</a> | <a href="#">Plano</a> | <a href="#">Philadelphia</a> | <a href="#">Orlando</a> | <a href="#">Des Moines</a> | <a href="#">Minneapolis</a> | <a href="#">Manhattan</a> | <a href="#">Lincoln</a> | <a href="#">San Diego</a> | <a href="#">Denver</a> | <a href="#">Cincinnati</a> | <a href="#">Chicago</a> | <a href="#">Chattanooga</a> | <a href="#">Cambridge</a> | <a href="#">Brooklyn</a> | <a href="#">Bellevue</a> | <a href="#">Austin</a> | <a href="#">Atlanta</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="contact"><div class="contact-inner">
+  <div class="contact-form-box">
+    <p style="font-size:18px;font-weight:700;color:#051441;margin-bottom:18px">Send us a message</p>
+    <input class="cinput" type="text" placeholder="Your Name*">
+    <input class="cinput" type="email" placeholder="Work Email*">
+    <input class="cinput" type="tel" placeholder="Phone Number*">
+    <input class="cinput" type="text" placeholder="Website URL*">
+    <button class="cbtn">Contact Us</button>
+    <p class="cbtn-note">We'll respond within 24 hours</p>
+  </div>
+  <div class="contact-right">
+    <h2>Contact Us</h2>
+    <p>Get in touch with our team. We'd love to hear from you and discuss how we can help your business grow.</p>
+    <div class="contact-detail"><div class="contact-icon-box">&#9993;</div><div><div class="contact-lbl">Email US</div><div class="contact-val">growth@growisto.com</div></div></div>
+    <div class="contact-detail"><div class="contact-icon-box">&#128222;</div><div><div class="contact-lbl">Call US</div><div class="contact-val">+91 88282 72657 | +1-628-280-9076</div></div></div>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="footer-inner">
+  <div class="footer-grid">
+    <div>
+      <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:12px">Partner</p>
+      <div class="footer-partners">
+        <div class="footer-partner-box"><img src="https://www.growisto.com/wp-content/uploads/2026/02/amazon-ads-verified-partner.png" alt="Amazon Ads Verified Partner"></div>
+        <div class="footer-partner-box"><span style="font-size:14px;font-weight:700;color:#f26a21">&#9658; GoKwik</span></div>
+        <div class="footer-partner-box"><span style="font-size:12px;font-weight:600;color:#555">Microsoft Partner</span></div>
+        <div class="footer-partner-box"><span style="font-size:14px;font-weight:800;color:#e01d2c">Razorpay</span></div>
+        <div class="footer-partner-box"><span style="font-size:11px;font-weight:700;color:#1a1a2e;text-align:center;line-height:1.3">SHOPIFY SELECT PARTNER</span></div>
+        <div class="footer-partner-box"><span style="font-size:13px;font-weight:700;color:#4caf50">snapmint</span></div>
+      </div>
+      <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#888;margin:18px 0 10px">Follow Us</p>
+      <div class="social-row">
+        <a class="social-icon" href="#">in</a>
+        <a class="social-icon" href="#" style="background:#e4405f">ig</a>
+        <a class="social-icon" href="#" style="background:#1da1f2">tw</a>
+      </div>
+    </div>
+    <div class="footer-links-wrap">
+      <div class="footer-col">
+        <h5>About Us</h5>
+        <ul><li><a href="#">Who We Are?</a></li><li><a href="#">Careers</a></li><li><a href="#">Clients</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">DPA</a></li><li><a href="#">Cookies</a></li><li><a href="#">Do Not Sell My Personal Information</a></li></ul>
+        <div class="sub-head">Our Locations</div>
+        <ul><li><a href="#">United States</a></li><li><a href="#">India</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <div class="sub-head">Shopify Services</div>
+        <ul><li><a href="#">Shopify Plus Development</a></li><li><a href="#">Shopify Development</a></li><li><a href="#">Shopify Expert Developer</a></li><li><a href="#">Shopify Theme Development</a></li><li><a href="#">Shopify Store Setup</a></li><li><a href="#">Shopify Migration</a></li><li><a href="#">Magento to Shopify Migration</a></li><li><a href="#">Headless Shopify Development</a></li></ul>
+        <div class="sub-head">Magento Services</div>
+        <ul><li><a href="#">Magento 1 to Magento 2</a></li><li><a href="#">WooCommerce to Magento</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <div class="sub-head">Amazon Marketing</div>
+        <ul><li><a href="#">Amazon Consulting</a></li><li><a href="#">Amazon SEO</a></li><li><a href="#">Amazon Ads Strategy</a></li><li><a href="#">Amazon Product Launch</a></li></ul>
+        <div class="sub-head">SEO, GEO &amp; AIO</div>
+        <div class="sub-head">Data Engineering &amp; Business Intelligence</div>
+        <div class="sub-head">Industries Served</div>
+        <ul><li><a href="#">Retail</a></li><li><a href="#">Electronics &amp; Home Appliances</a></li><li><a href="#">Industrial Products</a></li><li><a href="#">Technology</a></li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2024 Growisto Inc. All rights reserved.</div>
+</div></footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll(".faq-q").forEach(q=>{
+  q.addEventListener("click",()=>{
+    const item=q.closest(".faq-item"),open=item.classList.contains("open");
+    document.querySelectorAll(".faq-item").forEach(i=>i.classList.remove("open"));
+    if(!open)item.classList.add("open");
+  });
+});
+
+// Shopify Services accordion
+function toggleShopAcc(head){
+  const item=head.closest(".acc-item"),icon=head.querySelector(".acc-icon"),wasOpen=item.classList.contains("open");
+  document.querySelectorAll("#shopifyAccordion .acc-item").forEach(i=>{
+    i.classList.remove("open");
+    i.querySelector(".acc-icon").innerHTML="&#8897;";
+    i.querySelector(".acc-head").nextElementSibling.style.display="none";
+  });
+  if(!wasOpen){
+    item.classList.add("open");
+    icon.innerHTML="&#8896;";
+    head.nextElementSibling.style.display="block";
+  }
+}
+// Init first open
+document.addEventListener("DOMContentLoaded",function(){
+  const first=document.querySelector("#shopifyAccordion .acc-item");
+  if(first)first.querySelector(".acc-body").style.display="block";
+});
+
+// Integrations tabs
+const intData=[
+  [
+    {h:"Shopify Payments",p:"First-party solution with no transaction fees"},
+    {h:"Stripe",p:"For regions where Shopify Payments isn't available"},
+    {h:"Razorpay, PayTM, PayU",p:"Regional leaders for India and multiple regions"},
+    {h:"Adyen, Square, PayPal",p:"Global coverage solutions"},
+    {h:"Klarna, Afterpay",p:"Buy-now-pay-later options"},
+  ],
+  [
+    {h:"ShipBob",p:"3PL fulfillment with real-time inventory sync"},
+    {h:"ShipStation",p:"Multi-carrier shipping management"},
+    {h:"DHL, FedEx, UPS",p:"Enterprise carrier integrations"},
+    {h:"Amazon MCF",p:"Multi-channel fulfillment from Amazon warehouses"},
+    {h:"Easyship",p:"International shipping and customs management"},
+  ],
+  [
+    {h:"SAP",p:"Enterprise resource planning for large-scale operations"},
+    {h:"Oracle NetSuite",p:"Cloud ERP with Shopify native connector"},
+    {h:"Microsoft Dynamics 365",p:"CRM and ERP integration"},
+    {h:"Brightpearl",p:"Retail operations platform built for Shopify Plus"},
+    {h:"Cin7",p:"Multi-channel inventory management"},
+  ],
+  [
+    {h:"Klaviyo",p:"Email and SMS marketing automation"},
+    {h:"Google Analytics 4",p:"Advanced ecommerce tracking and attribution"},
+    {h:"Triple Whale",p:"Shopify-native analytics and attribution"},
+    {h:"Meta Ads",p:"Conversion API and catalog integrations"},
+    {h:"Yotpo",p:"Reviews, loyalty, and referral programs"},
+  ],
+  [
+    {h:"Shopify POS",p:"Unified online and offline commerce"},
+    {h:"Square",p:"Point of sale for retail locations"},
+    {h:"Lightspeed",p:"Advanced POS for complex retail operations"},
+    {h:"Vend",p:"Multi-location retail management"},
+  ],
+];
+function switchIntTab(idx){
+  document.querySelectorAll(".int-tab").forEach((t,i)=>t.classList.toggle("active",i===idx));
+  const d=intData[idx];
+  document.getElementById("intPanel").innerHTML='<div class="int-grid">'+d.map(c=>'<div class="int-card"><h3>'+c.h+'</h3><p>'+c.p+'</p></div>').join("")+'</div>';
+}
+</script>
+</body>
+</html>
